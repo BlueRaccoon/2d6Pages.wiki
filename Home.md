@@ -5,15 +5,22 @@ Welcome to the 2d6Pages wiki!
 |-|-|-|
 | E | F | G |
 
+
+### Schools of Magic
+
+|   Force   |     World     |    Soul     |
+| :-------: | :-----------: | :---------: |
+|    Air    |   Artillery   |    Anima    |
+|   Earth   |  Distortion   | Benediction |
+|   Fire    |    Enchant    | Channeling  |
+|    Ice    |   Solidics    |  Illusion   |
+| Lightning | Transmutation |    Scry     |
+|   Water   |     Void      |   Spirit    |
+
+### Available Schools
+
 |School|0|1|2|3|4|5|6|
-|  -   |-|-|-|-|-|-|-|
-| [Void](Magic-Void) | [Shadowshape](Magic-Void#Shadowshape) | [Inure](Magic-Void#Inure) | [Transgression](Magic-Void#Transgression) | [Corridor](Magic-Void#Corridor) | | |
+|  :-:   |-|-|-|-|-|-|-|
+| [Distortion](Magic-Distortion)
+| **[Void](Magic-Void)** | [Shadowshape](Magic-Void#Shadowshape) | [Inure](Magic-Void#Inure) | [Transgression](Magic-Void#Transgression) | [Corridor](Magic-Void#Corridor) | | |
 
-- [Void](Magic-Void)
-- [Void Shadowshape](Magic-Void#Shadowshape)
-
-[[Void|Magic Void]]
-
-## Header
-
-### Subheader
