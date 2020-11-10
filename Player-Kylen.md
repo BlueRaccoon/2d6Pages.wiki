@@ -13,20 +13,13 @@
 
 ## Skills
 
-- 4 – Fight
-- 3 – Knowledge • Ingenuity
-- 2 – Will • Arcane • Aim
-- 1 – Medicine • Athletics • Finance • ????
 
-----
-
-
-|          |           **Skills (1/2/3/4)**           |
-| :------: | :--------------------------------------: |
-| ***+4*** |            Fight • Ingenuity             |
-| ***+3*** |             Knowledge • Aim              |
-| ***+2*** |        Will • Arcane • **ΩVoid**         |
-| ***+1*** | Athletics • Finance • Empathy • Presence |
+|          |              **Skills (1/2/4/5)**              |
+| :------: | :--------------------------------------------: |
+| ***+4*** |                     Fight                      |
+| ***+3*** |             Ingenuity • Knowledge              |
+| ***+2*** |        Will • Arcane • **ΩVoid** • Aim         |
+| ***+1*** | Athletics • Finance • Empathy • Presence • ??? |
 
 **Specialty :** Gadgets   
 *(Specialties can be used in place of Skills when the subject of your specialty is involved)*
@@ -157,11 +150,15 @@
 
 ### Balance Patch Notes (11/9)
 
+- The way **Skills** are gained during progression is being changed; your Skill Grid has been shuffled slightly to reflect this
 - **Specialties** now work differently, and no longer take up space on the Skill Grid
 - **Voidshell Garb** no longer gives flat mental resistance; instead, it allows using Armor and Shield against Mental Damage
 - **Crossbow** stats have been slightly adjusted
 - **The Wireshot** has been tweaked to act as a more conventional ranged weapon. It is more general-purpose, but benefits less from Body and Ingenuity. The 'Backfire' effect has been removed.
 - **Ramshackle Bombs** description updated to reflect new mechanics
 - **Traits** are undergoing an overhaul; existing capabilities from Traits are 'Legacy' and will be altered somewhat
-  - **Pack Rat's Bag** has been added to Gear
+  - **Pack Rat's Bag** has been added to Gear to reflect 'Pack Rat' trait
+  - Traits, Techniques, Recipes, Familiarity, and Research will be revisited shortly; for anything not listed, hold tight for a bit
+- Gizmit's stats and spells tweaked to reflect new rules
+  - Gizmit technically counts as a 'Gadget'
 
