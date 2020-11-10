@@ -9,7 +9,8 @@ Welcome to the 2d6Pages wiki!
 |  -   |-|-|-|-|-|-|-|
 |  | | | | | | |
 
-[Void](Magic-Void)
+- [Void](Magic-Void)
+- [Void Shadowshape](Magic-Void#Shadowshape)
 
 [[Void|Magic Void]]
 
