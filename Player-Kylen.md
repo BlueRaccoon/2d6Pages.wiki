@@ -6,7 +6,7 @@
 | :---: | :----: | :----: | :---: |
 |   4   |   2    |   2    |   3   |
 
-**✚Health :**  8   
+**✚Health :**  9   
 **⛊Armor :**  2 *Reinforced* (+1 with Mask)  
  **⤩Defense :**  13 (11) (*↻Parry: 15*)  
 **Mana** – [ΩVoid  2]
