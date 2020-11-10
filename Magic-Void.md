@@ -1,5 +1,6 @@
-
 # Void Spells (Basic)
+
+• [T0 Shadowshape](#Shadowshape) • [T1 Inure](#Inure) • [T2 Transgression](#Transgression)
 
 
 ## Shadowshape

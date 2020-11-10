@@ -1,10 +1,6 @@
 # Lightning Spells (Basic)
 
-- [T0: Static](#Static)
-- [T1: Storm Touch](Storm Touch)
-- [T2: Lightning](#Lightning)
-
-
+• [T0 Static](#Static) • [T1 StormTouch](#Storm Touch) • [T2 Lightning Bolt](#Lightning Bolt)
 
 ## Static
 
