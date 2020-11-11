@@ -2,7 +2,13 @@
 - [Kylen](player-kylen)
 - [Lyra](player-lyra)
 
+---
+
 ### Basic Spells
+Air • Earth • Fire • Ice • [Lightning](magic-lightning) • Water
+
+---
+
 | | | |
 |:-:|:-:|:-:|
 |    Air    |   Artillery   |    Anima    |
