@@ -8,8 +8,8 @@
 
 - [🗲Lightning](magic-lightning)
 - [ΩVoid](magic-void)
+- [🜛Illusion](magic-illusion#Basic-Spells)
 - [⚉Anima](magic-anima#Basic-Anima-Spells)
-
 - ☁Air ◭Earth 🜂Fire ❆Ice [🗲Lightning](magic-lightning) ☂︎Water
 - ☄Ballistic ⇆Distortion ⚝Enchant ⛓Solidics ⚖Transmute [ΩVoid](magic-void)
-- [⚉Anima](magic-anima#Basic-Anima-Spells) ❂Benedict ♜Channel 🜛Illusion ⛯Scry ☯︎Spirit
+- [⚉Anima](magic-anima#Basic-Anima-Spells) ❂Benedict ♜Channel [🜛Illusion](magic-illusion#Basic-Spells) ⛯Scry ☯︎Spirit
