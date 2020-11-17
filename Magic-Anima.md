@@ -2,6 +2,8 @@
 
 **[Basic Spells](#Basic-Anima-Spells)** : [Puppeteer](#Puppeteer) • [Puppet Strings](#Puppet-Strings) • [Spark of Life](#Spark-of-Life)
 
+### About Animating Objects
+
 #### Rules for Animating Objects
 
 Only inert, immobile objects can be Animated. This includes most non-living things, as well as most plants and fungi.
@@ -44,7 +46,7 @@ Generally, more powerful magic is needed to animate larger objects. Objects fit 
 
 ## Basic Anima Spells
 
-#### Puppeteer
+### Puppeteer
 
 **[Puppeteer](Magic-Anima#Puppeteer)** — T0 Anima (Basic Spell)
 
@@ -55,7 +57,7 @@ Generally, more powerful magic is needed to animate larger objects. Objects fit 
 
 ---
 
-#### Puppet Strings
+### Puppet Strings
 
 **[Puppet Strings](Magic-Anima#Puppet-Strings)** — T1 Anima (Basic Spell)
 
@@ -70,7 +72,7 @@ Generally, more powerful magic is needed to animate larger objects. Objects fit 
 
 ---
 
-#### Spark of Life
+### Spark of Life
 
 **[Spark of Life](Magic-Anima#Spark-of-Life)** — T2 Anima (Basic Spell)
 
