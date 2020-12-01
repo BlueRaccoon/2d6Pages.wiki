@@ -19,7 +19,7 @@
 | ***+4*** |                 **🜛Illusion**                  |
 | ***+3*** |              Empathy • Manipulate • ???         |
 | ***+2*** |  **⇆Distortion** • Finance • Presence • Charm  |
-| ***+1*** | **◭Earth** • Network • Stealth • Arcane • ???? |
+| ***+1*** | **◭Earth** • Network • Stealth • Arcane • Perception |
 
 **Specialty :** Beasts, Animates, Void Creatures  
 *(Specialties can be used in place of Skills when the subject of your specialty is involved)*
