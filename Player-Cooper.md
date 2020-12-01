@@ -7,7 +7,7 @@
 |   3   |   4    |   2    |   2   |
 
 **✚Health :**  8   
-**⛊Armor :**  2   
+**⛊Armor :**  3   
 **⤩Defense :**  13 (12) 
 
 ## Skills
