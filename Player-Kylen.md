@@ -76,7 +76,7 @@
 - **Tinker's Crowbar** [T1 Gadget]: Once/day, the holder may roll ♣Ingenuity to attempt to remove/disable any mundane lock, or to safely pry loose one part of a larger object without damaging it or the base object. The difficulty is typically the Tier of the object or lock.
 - **Comm Stone** [T3 Artifact: Scry/Enchant] : While in a city that supports CommStone access, you can contact anyone else in the same city with a Comm Stone that has linked to yours. You may also access the Aether in that city - a network of information maintained by other commstone users
 - **Spell Gem (Lightning)** [T2 Artifact] : This gem can contain one spell of the specified school of equal or lower Tier to itself. The spell can be cast once for free by the holder of the gem (the Spell Roll is the minimum needed to cast the spell), after which the gem is Empty. Once emptied, anyone can cast a gem of appropriate school and tier into it, storing that spell for later.
-
+- Three Unmarked Vials from an Imp's Nest
 
 ---
 
