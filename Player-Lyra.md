@@ -46,10 +46,15 @@
 - Potions labeled "Glowsight", "Breathless", "Vibrance", "Blackmind"
 - A tome written by deranged Animate cultists, detailing numerous unsavory animatic rituals
 - A pair of fashionable glasses which reveals Anima or Enchant magic up to 2m away from the wearer
+- A Statue indicating Royal Friendship on Yun Shen
+- A Goblin License (License to own/carry Goblins in Enterprise Cities; also used by Circuit)
 - A Mirror which reflects your murder at the hands of someone who wishes you harm
 - 2 Wine Glasses which turn any poured liquid into the blood of the pourer
 - A lamp which springs to life and performs simple tasks, but only if insulted or demeaned
 - A pen that can take dictations or, if pressed, demonstrate modest artistic skills
+- One bottle of Magic Dye (Transmutation T1)
+- Mysterious Doll from Ahriman
+- 3 T1 Anima Essence
 
 ---
 
