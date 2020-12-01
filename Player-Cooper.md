@@ -20,8 +20,8 @@
 | **+2** |     Athletics • Endure • Presence • Stealth      |
 | **+1** | Finance • Knowledge • Perception • ????? • ????? |
 
-**Specialty :**  - - -   
-*(Specialties can be used in place of Skills when the subject of your specialty is involved)*
+**Specialty :**  Cooking   
+*(Specialties can act as +2 Skills when the subject of your specialty is involved)*
 
 ## Gear
 
@@ -54,6 +54,7 @@
   - *A black mantle with blue inlay, embroidered with "Ten Fletched" along the hem. While in motion, creates an illusion of being filled with arrows.* Allows casting Slipstream at T1 or T2
   - [◇] Slip through a momentary portal, warping 1 Area/Tier (roughly 5m)
 - **CommStone [T3]** — Communication Stone with Aethernet connection. Hands-free (telepathic). Previous owner died dramatically.
+- **Bear Trap** [T2] Trap - Set up a Trap (Single use, `♦Security vs ♦Security/Perception`)
 
 ---
 
@@ -73,13 +74,15 @@
 #### Trinkets
 
 - Climbing Gear
+- Rope
 - Torches
 - Novelty YunShen Hat
 - Novelty Arcanozone Golfball/Token Dispenser
 - Wheatfield To-Go Hot Chocolate Mug
 - "Frank's Artifacts O'vr 'Ere (Definitely Real artifacts Guaranteed)" Magnetic Business Card
 - Imp-Sized Cage (Pet carrier)
-
+- Necklace; one Organder claw
+- Small tin of Laquer
 
 
 ## Techniques
@@ -121,7 +124,7 @@
   - Gain Advantage on Initiative next round. On the first round of a Conflict (if you are not suprised), also gain Advantage on Initiative
   - *(Trained in ambush readiness by a Saltstalker and Spirit Fox)*
 - `[◇◇]` **Stable Step**
-  - Carefully Move without breaking *Guard, Planted,* or other effects that are typically lost while moving. Does not trigger Hazards.
+  - Carefully Move without breaking *Guard, Planted,* or other effects that are typically lost while moving. Does not trigger Hazards. (Can activate as Action)
 - `[◆]` **Sharpshooter** [Stance]
   - Each round, choose an area you can see to Guard with a Ranged Weapon. You can make ↻Free Attacks against any target that enters, leaves cover, or moves within that area.
   - You can declare a Large Area or two different areas, but attacks have `Difficulty+1`
