@@ -26,7 +26,7 @@
 |  🗲   | The most dangerous thing when facing a Stormcaller is a simple touch. Not only can it shock and burn, but once marked, impossible forces draw you together |
 | :--: | :----------------------------------------------------------- |
 |  ◆ƒ  | Using a glove or empty hand, make a Close Attack against a target (using your Spell Roll). Deal `Td6(T)` Shock damage on hit, **Disrupt** and **Push** on Crit. While you maintain focus, the target is Marked. You feel a pull towards them as long as they are within 20m of you. |
-|  ◇   | If you have Marked a target with Storm Touch, you can Fly 1/Tier towards or away from your target *(Move 1/Tier to target while ignoring Reactions and Terrain)*. This effect can launch you roughly 5m/Tier. |
+|  ◇   | If you have Marked a target with Storm Touch, you can Fly `1+Tier` towards or away from your target *(Move while ignoring Reactions and Terrain)*. This effect can launch you roughly 5m/Tier. |
 
 
 

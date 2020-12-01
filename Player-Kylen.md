@@ -35,6 +35,12 @@
   - `[⚂⚃+5]` – `[Ranged:Short]` – `3(2) Pierce Damage` 
   - **Enemy Hook**  – When hitting a smaller target (or one of equal size and less ♣Body), they are dragged to you (either into your area, or into Close Quarters). This counts as a Fly effect (Move Action, ignore Terrain/Reaction). When hitting a larger target, you are instead dragged to them.
   - **[◇/↻] Wall Hook** – You can hook onto a wall or large surface using `♠Aim/Ingenuity` as a normal ranged attack. You can hook onto a surface while falling as a ↻Reaction with +1 Difficulty
+- **Stormclaw Gauntlet** *(Left)* - [T2 Artifact:Lightning] Unarmed Weapon - `♣♠Fight`
+  - `[⚂⚃+5]` - `[Close]` - `3(3) Rend Damage` +Bleed
+  - Holds 2 Lightning Mana, cast Storm Touch automatically at T1 or T2. When making an Unarmed Attack, you can add the effects of 'Storm Touch' to that attack.
+  - **Storm Touch** 
+    - [◆f] Make a Close Attack, dealing `Td6(T)` Shock Damage on hit, Disrupt/Throw on Crit. While maintaining focus, target is Marked. You can sense them up to 30m away.
+    - [◇] Fly `1+t` towards/away from a Marked Target (roughly 5m/T)
 - **Shortsword** — [T1] 1-Handed Melee/Close Weapon – ♣♠Fight
   - `[⚂⚃+8]` – `[Melee/Close]` – `3(3) Slash/Pierce Damage` *1-Handed*
 - **Crossbow** — [T1] 2-Handed Ranged Weapon – ♣♠Aim
