@@ -19,7 +19,7 @@
 | ***+4*** |                     Fight                      |
 | ***+3*** |             Ingenuity • Knowledge • **ΩVoid**   |
 | ***+2*** |        Will • Arcane • Aim • Presence   |
-| ***+1*** | Athletics • Finance • Empathy • ??? • ??? |
+| ***+1*** | Athletics • Finance • Empathy • Perception • ??? |
 
 **Specialty :** Gadgets   
 *(Specialties can be used in place of Skills when the subject of your specialty is involved)*
