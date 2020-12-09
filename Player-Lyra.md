@@ -7,9 +7,11 @@
 |   2   |   2    |   4    |   3   |
 
 **✚Health :**  9   
-**⛊Armor :**  0  
+**⛊Armor :**  3R  
  **⤩Defense :**  11  
 **Mana** – [🜛Illusion 4] [⇆Distortion 2] [◭Earth 1] [+Artifact 3]
+
+> _**Reinforced Armor** is recovered after being Injured_
 
 ## Skills
 
@@ -33,14 +35,16 @@
   - `[⚂⚃+2]` – `[Close]` – `3(♥) Slash Damage` 
   - Bleed(1) – Deal +1 Damage when not blocked/reduced by Armor/Shield
   - Gain Fortune on Ambush rolls (Re-roll a 1)
-- **Important Suit** – Light Armor – ⛊0
-  - Gain Advantage on rolls that involve looking important
+- **Bespoke Armored Suit** - Light Armor (T3) - ⛊3R
+  - Comfortable, self-cleaning, stainproof. Always looks fresh-pressed. Extremely durable.
+  - Gain Advantage on any rolls that involve looking important
 
 ---
 
 - **Mana Bracelet** — T2 Artifact (Enchant) – Store or Retrieve up to 3 Mana as an Action
 - **Comm Stone** — T3 Artifact (Scry/Enchant) – While in a city that supports CommStone access, you can contact anyone else in the same city with a Comm Stone that has linked to yours. You may also access the Aether in that city - a network of information maintained by other commstone users
 - **Anchoring Orb** — T3 Artifact (Distortion) – Temporarily conjure the creature wearing the matching collar to your location
+- Important Suit - Lyra's old suit (Light ⛊0; Important-Looking)
 - Crystal Eye — Artifact (Scry/Enchant) – *Obtained from Fern* 
 - Contract — T2 Artifact (Spirit/Benediction) – Magical Contract preventing information about Wizard Tower from being learned from signers by accident or coercion. Reliable in most circumstances.
 - Potions labeled "Glowsight", "Breathless", "Vibrance", "Blackmind"
@@ -55,6 +59,7 @@
 - One bottle of Magic Dye (Transmutation T1)
 - Mysterious Doll from Ahriman
 - 3 T1 Anima Essence
+- 3 T1 Void Essence
 
 ---
 
