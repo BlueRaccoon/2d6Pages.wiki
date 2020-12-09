@@ -47,6 +47,20 @@
   - `[⚂⚃+5]` – `[Ranged:Medium]` – `3(3) Pierce Damage` 
   - **Reload[◇]** – A Minor Action must be spent loading this weapon before firing it again
   - **Pierce[1]** – Each point of Armor blocks 1 less damage from this weapon
+- **Spellbreaker Sword** - [T2] Versatile Melee Weapon / Artifact(⚝Enchant) - ♣♠Fight
+  - A magic sword hilt. When [◆]Activated (up to 1 hour between charges), create a transparent Straightsword and casts 'Spellbreaker' at T1, enchanting the sword.
+  - `[⚂⚃+8]` – `[Melee]` – `4(3) Slash Damage` *1-Handed* - `+1(1) Disenchant Damage`
+  - `[⚂⚃+8]` – `[Melee]` – `5(3) Slash Damage` *2-Handed* - `+1(1) Disenchant Damage`
+  - On Hit: Dispel one T0 Effect, damage a T0 Artifact held by target, or deal +1 Disenchant Damage
+  - On Crit: Increase Disenchanting effects by 1
+
+> **Spellbreaker** -- T1 ⚝Enchant (Mage-at-Arms Form)  
+[◆f] Enchant a weapon to scramble and rend magical effects. When the weapon hits, it can do one of the following:  
+• Dispel one ongoing magical effect of lower Tier affecting your target  
+• Damage one artifact or magical item of lower Tier held by your target *(Damaged objects are ineffective until fixed; Damaging them again breaks them)*  
+• Deal additional Disenchant damage equal to `Tier` to an Animate, Spirit, or Elemental  
+On Crit, the Tier counts as 1 higher  
+
 
 ---
 
