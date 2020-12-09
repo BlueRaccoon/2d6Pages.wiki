@@ -44,6 +44,7 @@
 - **Mana Bracelet** — T2 Artifact (Enchant) – Store or Retrieve up to 3 Mana as an Action
 - **Comm Stone** — T3 Artifact (Scry/Enchant) – While in a city that supports CommStone access, you can contact anyone else in the same city with a Comm Stone that has linked to yours. You may also access the Aether in that city - a network of information maintained by other commstone users
 - **Anchoring Orb** — T3 Artifact (Distortion) – Temporarily conjure the creature wearing the matching collar to your location
+- **Unknown Rod** - T2 Artifact (???) - An unidentified magic rod, found in a cart full of skeletons
 - Important Suit - Lyra's old suit (Light ⛊0; Important-Looking)
 - Crystal Eye — Artifact (Scry/Enchant) – *Obtained from Fern* 
 - Contract — T2 Artifact (Spirit/Benediction) – Magical Contract preventing information about Wizard Tower from being learned from signers by accident or coercion. Reliable in most circumstances.
