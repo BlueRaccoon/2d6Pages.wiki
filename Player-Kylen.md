@@ -131,7 +131,8 @@ On Crit, the Tier counts as 1 higher
 
 # Gizmit
 
-*[T1] Tiny Animate Gadget*
+*[T1] Tiny Animate Gadget*  
+[Back to Kylen](#Kylen-Theris)  
 
 | ♣Body | ♠Grace | ♥Heart | ♦Mind |
 | :---: | :----: | :----: | :---: |
