@@ -5,6 +5,9 @@
 
 ---
 
+### Rules & Reference
+- [Injury & Medicine](injury)
+
 ### Magic
 
 - [🗲Lightning](magic-lightning)
