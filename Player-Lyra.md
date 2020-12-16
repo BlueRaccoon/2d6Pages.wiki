@@ -19,9 +19,9 @@
 |          |              **Skills (1/3/4/5)**              |
 | :------: | :--------------------------------------------: |
 | ***+4*** |                 **🜛Illusion**                  |
-| ***+3*** |              Empathy • Manipulate • ???         |
+| ***+3*** |              Empathy • Manipulate • Perception         |
 | ***+2*** |  **⇆Distortion** • Finance • Presence • Charm  |
-| ***+1*** | **◭Earth** • Network • Stealth • Arcane • Perception |
+| ***+1*** | **◭Earth** • Network • Stealth • Arcane • ??? |
 
 **Specialty :** Beasts, Animates, Void Creatures  
 *(Specialties can be used in place of Skills when the subject of your specialty is involved)*
