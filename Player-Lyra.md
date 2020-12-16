@@ -41,16 +41,36 @@
 
 ---
 
-- **Mana Bracelet** — T2 Artifact (Enchant) – Store or Retrieve up to 3 Mana as an Action
-- **Comm Stone** — T3 Artifact (Scry/Enchant) – While in a city that supports CommStone access, you can contact anyone else in the same city with a Comm Stone that has linked to yours. You may also access the Aether in that city - a network of information maintained by other commstone users
-- **Anchoring Orb** — T3 Artifact (Distortion) – Temporarily conjure the creature wearing the matching collar to your location
-- **Unknown Rod** - T2 Artifact (???) - An unidentified magic rod, found in a cart full of skeletons
-- Important Suit - Lyra's old suit (Light ⛊0; Important-Looking)
-- Crystal Eye — Artifact (Scry/Enchant) – *Obtained from Fern* 
+#### Artifacts
+
+- **Mana Bracelet** `[T2 Artifact:⚝ENC]` 
+  - `[◆]` Store or retrieve up to 3 Mana while wearing.
+  - *Obtained by blackmail from a suspicious man in Altair. Expensive-looking*
+- **Mirror Knight Emblem** `[T3 Artifact: 🜛ILL]`
+  - A highly ornate silver badge with pearl inlay. While wearing it, any Illusion Spell you cast that creates a 'Mirror' illusion (an illusion of the caster or something else as it really appears), that spell costs 1 less Mana
+  - *A special insignia granted to the elite Royalist force 'The Mirror Knights'. Given as a gift by Isabella after rescuing her cook and companion Gavin.*
+- **Flow Specs** `[?? Artifact: ⚝ENC]`
+  - A set of old but fashionable glasses, with odd divots in the rims for holding magical beads. The wearer can detect certain schools of magic from up to 2m away (or in the same area) based on the beads inserted
+  - Currently shows Anima and Enchant Magic
+  - *Purchased from the Mirage Bazaar, in trade for a high-quality essence of hatred*
+- **CommStone** `[T3 Artifact: ⛯SCR⚝ENC]` 
+  - While in a city that supports CommStone access, you can contact anyone within that city with a link to your stone. You can also access that city's Aether - a network of news and information maintained by other CommStone users. A staple of Enterprise city life.
+  - *A long-time keepsake from your early days on the streets of Altair*
+- **Anchor Orb** `[T3 Artifact: ⇆DIS]`
+  - `[◆]` Temporarily conjure the creature wearing a matching Anchor Collar to the orb's position, aware and ready to act. It is returned to its original location after 1 Hour, or if it would otherwise be seriously hurt (it is unable to transport other goods or creatures this way). Generally considered safe and humane, but very inadvisable for use on humans.
+  - *A gift from Uma Rue after winning a Circuit match against a Stone Sentinel*
+
+
+---
+
+#### Other
+
+- Unknown Rod - `T2 Artifact ???` — An unidentified magic rod, found in a cart full of skeletons
+- Important Suit — Lyra's old suit (Light ⛊0; Important-Looking)
+- Crystal Eye — `Artifact ⛯SCR⚝ENC` – *Obtained from Fern* 
 - Contract — T2 Artifact (Spirit/Benediction) – Magical Contract preventing information about Wizard Tower from being learned from signers by accident or coercion. Reliable in most circumstances.
 - Potions labeled "Glowsight", "Breathless", "Vibrance", "Blackmind"
-- A tome written by deranged Animate cultists, detailing numerous unsavory animatic rituals
-- A pair of fashionable glasses which reveals Anima or Enchant magic up to 2m away from the wearer
+- A tome written by deranged Animate cultists, detailing numerous unsavory Animatic rituals
 - A Statue indicating Royal Friendship on Yun Shen
 - A Goblin License (License to own/carry Goblins in Enterprise Cities; also used by Circuit)
 - A Mirror which reflects your murder at the hands of someone who wishes you harm
@@ -65,7 +85,7 @@
 ---
 
 - A Gaes, born of a promise made to a queen
-- Several roommates in your mind: Oz, Ide, Santello
+- Several roommates in your mind: Oz (Spiritwood Mushroom), Ide (Hinter Warrior), Santello (Knowledge Enthusiast)
 - The name *'Ludontis'*
 
 ## Techniques
