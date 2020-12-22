@@ -7,6 +7,7 @@
 
 ### Rules & Reference
 - [Injury & Medicine](injury)
+- [Hazards](Hazards)
 
 ### Magic
 
