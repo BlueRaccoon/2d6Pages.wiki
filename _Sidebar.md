@@ -24,15 +24,13 @@
 [`🜂FIR`](magic-fire)
 [`❆ICE`](magic-ice)
 [`🗲LIT`](magic-lightning)
-[`☂WAT`](magic-water)
-
+[`☂WAT`](magic-water)    
 [`☄BAL`](magic-ballistic)
 [`⇆DIS`](magic-distortion)
 [`⚝ENC`](magic-enchant)
 [`⛓SOL`](magic-solidics)
 [`⚖TRN`](magic-transmutation)
-[`ΩVOI`](magic-void)
-
+[`ΩVOI`](magic-void)    
 [`⚉ANI`](magic-anima)
 [`❂BEN`](magic-benediction)
 [`♜CHN`](magic-channeling)
