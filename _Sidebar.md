@@ -16,6 +16,7 @@
 - [🜛Illusion](magic-illusion#Basic-Spells)
 - [⚉Anima](magic-anima#Basic-Anima-Spells)
 - [☁Air](magic-air)
+- [🜂Fire](magic-fire)
 
 - - -
 
