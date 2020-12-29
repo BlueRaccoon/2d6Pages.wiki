@@ -1,9 +1,16 @@
 
-[Wind Hare](#wind-hare) • [Darkwind Hare](#darkwind-hare) • [Tempest Hare](#tempest-hare)
+[Zephyr Hare](#zephyr-hare) • [Darkwind Hare](#darkwind-hare) • [Tempest Hare](#tempest-hare)
 
-## Wind Hare
+## Zephyr Hare
 
-*[T0] Tiny Elemental(☁Air) Beast*
+<details>
+<summary> <i>[T0] Tiny Elemental(☁Air) Beast </i> </summary>
+
+|Tier 0| Tiny Elemental(☁Air) Beast |
+|:-:|:-:|
+| ![Zephyr Hare](https://github.com/BlueRaccoon/2d6Pages/blob/master/image/rabbit.png) | *Info Text Here* |
+</details>
+
 
 | ♣Body | ♠Grace | ♥Heart | ♦Mind |
 | :---: | :----: | :----: | :---: |
@@ -31,7 +38,14 @@
 
 ## Darkwind Hare
 
-*[T2] Small Elemental(☁Air) Beast*
+<details>
+<summary> <i>[T2] Small Elemental(☁Air) Beast </i> </summary>
+
+|Tier 2| Small Elemental(☁Air) Beast |
+|:-:|:-:|
+| ![Darkwind Hare](https://github.com/BlueRaccoon/2d6Pages/blob/master/image/rabbitB.png) | *Info Text Here* |
+</details>
+
 
 | ♣Body | ♠Grace | ♥Heart | ♦Mind |
 | :---: | :----: | :----: | :---: |
@@ -88,6 +102,13 @@
 
 <details>
 <summary> <b><i>[T4] Small Elemental(☁Air) Beast (Spoiler) </i></b> </summary>
+
+
+|Tier 4| Small Elemental(☁Air) Beast |
+|:-:|:-:|
+| ![Tempest Hare](https://github.com/BlueRaccoon/2d6Pages/blob/master/image/rabbitC.png) | *Info Text Here* |
+
+
 
 | ♣Body | ♠Grace | ♥Heart | ♦Mind |
 | :---: | :----: | :----: | :---: |
