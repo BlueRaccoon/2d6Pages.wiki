@@ -17,11 +17,11 @@
 ## Skills
 
 
-|          |              **Skills (1/3/4/5)**              |
-| :------: | :--------------------------------------------: |
-| ***+4*** |                 **🜛Illusion**                  |
-| ***+3*** |              Empathy • Manipulate • Perception         |
-| ***+2*** |  **⇆Distortion** • Finance • Presence • Charm  |
+|          |             **Skills (1/3/4/5)**              |
+| :------: | :-------------------------------------------: |
+| ***+4*** |                 **🜛Illusion**                 |
+| ***+3*** |       Empathy • Manipulate • Perception       |
+| ***+2*** | **⇆Distortion** • Finance • Presence • Charm  |
 | ***+1*** | **◭Earth** • Network • Stealth • Arcane • ??? |
 
 **Specialty :** Beasts, Animates, Void Creatures  
@@ -107,7 +107,7 @@
 
 *[To-Do: Finish Magic links]* <br>[Legacy Obscura](https://htmlpreview.github.io/?https://github.com/BlueRaccoon/2d6Pages/blob/master/VS_Obscura.html) • [Legacy Dash](https://htmlpreview.github.io/?https://github.com/BlueRaccoon/2d6Pages/blob/master/VS_Dash.html) 
 
-### Illusion
+<details><summary><b> Illusion </b> (Basic Spells) </summary>
 
 **[Hologram](Magic-Illusion#[T0]-Hologram)** — T0 🜛Illusion (Basic Spell)
 
@@ -137,9 +137,22 @@
 
 **[Mindscape](Magic-Illusion#[T4]-Mindscape)** — T4 🜛Illusion (Basic Spell)
 - *( TBA — Disguise a large area with a massive illusion that you control, allowing you to seemingly bend space and time for those within it )*
+</details>
 
-### Distortion
+<details><summary><b> ⇆Distortion (Basic Spells)</b></summary>
+</details>
 
-### Earth
+<details><summary><b> ◭Earth (Basic Spells)</b></summary>
 
+**Earthshape** – T0 ◭Earth (Basic Spell)
 
+- Earth bends passively to your will, allowing you to add `◭Earth` to any ♣Body rolls that involve climbing, moving, shaping, or breaking Earth. While using your bare hands, you can work as efficiently as if you had a shovel or chisel.
+- [◆] Cause one earthen area to fill with rubble, mud, or sliding sand, creating Difficult Terrain (Medium Range). You can later move or remove that terrain the same way.
+
+**Monolith** – T1 ◭Earth (Basic Spell)
+- On any earthen surface (Medium range), cause a Medium (`♟3`) stone monolith to erupt from the ground. (in the shape of a menhir, obelisk, or statue of your choice). **Enhanced:** Summon a Large Monolith (+1dmg/block)
+- [◆] Erupt the stone beneath a target, dealing `3(Skill)` damage and Knocking Down targets of similar size. If the target is Knocked Down already, the attack is Keen and Throws the target on Crit.
+- [◇] Summon a monolith in front of an ally, granting them Cover (as though they had taken cover)
+- [↻] Have the Monolith spring up in front of an ally, acting as a Shield for `Skill+Tier` Damage against a single attack, trap, or hazard.
+
+</details>
