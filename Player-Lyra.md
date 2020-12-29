@@ -1,6 +1,7 @@
 # Lyra Perbella
 
-[Skills](#Skills) • [Gear](#Gear) • [Techniques](#Techniques) • [Magic](#Magic) 
+[Skills](#Skills) • [Gear](#Gear) • [Techniques](#Techniques) • [Magic](#Magic)   
+**Allies**: [[Goblin Cult|Goblin-Cult]] • [[Yucca|Slipstream-Lizard]] • [[Thelma & Louise|Zephyr-Hare]] • Doorhinge Butterfly
 
 | ♣Body | ♠Grace | ♥Heart | ♦Mind |
 | :---: | :----: | :----: | :---: |
@@ -141,7 +142,4 @@
 
 ### Earth
 
----
-
-*[To-Do: Transcribe Rabbit, Goblin, [Lizard](https://github.com/BlueRaccoon/2d6Circuit/wiki/Beast:-Slipstream-Lizard) Stat Sheets]* 
 
