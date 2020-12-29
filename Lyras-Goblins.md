@@ -105,7 +105,7 @@
   - Temporarily transfer one property from the caster to one willing character the caster can see, or from that target to the caster. Either party can cancel the effect at will. Any two characters can only have one 'Bestowed' effect between them at once.
   - [◇] Transfer any temporary ongoing effect (of the same Tier or lower). The caster can choose whether to transfer 'Focus' from ongoing effects.
   - [◆] Transfer one Technique, Spell, Skill, Familiarity, Specialty, or similar character trait (Value of skill can be at most ``❂Benediction+1`). If transferring a Magic skill, you also transfer your Mana reserve.
-  - **Enhance :** Bestow an additional property
+  - **Enhance :** Bestow an additional property, or allow a willing ally to bestow a property that was granted to you
 
 - **Wellbeing** — T2 ❂Benediction (Basic Spell)
 
