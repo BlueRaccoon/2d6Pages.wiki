@@ -1,5 +1,6 @@
-# Lyra's Goblins
-[Goblin Squad](#Goblin-Squad) • [Gorbic, Goblin Prophet](#Gorbic-Goblin-Prophet)
+# Lyra's Allies
+[Goblin Squad](#Goblin-Squad) • [Gorbic, Goblin Prophet](#Gorbic-Goblin-Prophet) • [[Yucca, Slipstream Lizard|Slipstream-Lizard]] • [[Thelma & Louise, Zephyr Hare|Zephyr-Hare]]
+
 
 ## Goblin Squad
 
@@ -19,15 +20,14 @@
 - `[2]` Stealth • Perception
 - `[1]` Aim • Survival • ???
 
-### Gear and Techniques
+### Gear
 
-```
-{+6} ShortSword : Fgt-Mixed : 3(3)
-{+6} Sling      : Aim-Short : 2(3)
-[L] Cheap Shield: ↻Shield(1)
-[L] Rugged Garb : ⛊1
-```
+- **[+6] Shortsword** — Mixed Weapon – `3(3)` Slash/Pierce Damage
+- **[+4] Sling** — Ranged Weapon (Short) – `2(3)` Blunt Damage
+- **Cheap Wood Shield** — Light Shield – `↻Shield(1)`
+- **Rugged Garb** — Light Armor – `⛊1`
 
+### Abilities
 - **[–] Extrasense** : 6m Darkvision; Keen Smell
   - Able to see at Medium Range in Darkness
   - Able to 'Search' Large Areas using Smell
@@ -45,9 +45,9 @@
 - **[◇] Nimble** : Pick 2 : Hide, Move, Take Cover, Reload, Escape from Restraint
 - **[◆] Surprise!** : While Hidden, make an Ambush that's *Keen* *(Crit on 5 or 6)*
 
-~~Barrett~~ • Jarrett • Garrett • Marrett • Ferrett • Amanda • Miranda • Chloe • Zoey • Steve • Stephen • Bob
+> ~~Barrett~~ • Jarrett • Garrett • Marrett • Ferrett • Amanda • Miranda • Chloe • Zoey • Steve • Stephen • Bob
 
-
+---
 
 ## Gorbic, Goblin Prophet
 
@@ -67,14 +67,13 @@
 - `[2]` Stealth • ???
 - `[1]` Fight • Aim  • ???
 
-### Gear and Techniques
-```
-{+4} ShortSword : Fgt-Mixed : 3(3)
-{+4} Sling      : Aim-Short : 2(3)
-[L] Voidshell Shield : ↻Shield(2) +Cover
-   - Shield+1 vs Mental; ADV on Stealth in shadows
-[L] Prophet Raiment : ⛊1
-```
+### Gear
+- **[+4] Shortsword** — Mixed Weapon – `3(3)` Slash/Pierce Damage
+- **[+4] Sling** — Ranged Weapon (Short) – `2(3)` Blunt Damage
+- **Voidshell Shield** — Light Shield – `↻Shield(2)` +Cover on use
+- **Prophet Raiment** — Light Armor – `⛊1`; Mark of the Prophet of Fluffy
+
+### Abilities
 - **[–] Extrasense** : 6m Darkvision; Keen Smell
   - Able to see at Medium Range in Darkness
   - Able to 'Search' Large Areas using Smell
@@ -95,8 +94,7 @@
 - **Endorse** — T0 ❂Benediction (Basic Spell)
   - [◆] Announce your approval and support of one target you can see. The target recovers ✚Health equal to your `❂Benediction`, and gains *Fortune* on one roll over the next minute involving the endorsed task.
   - If a small ceremony, presentation, or other act of symbolic significance is held during a shared meal or similar gathering, the caster can grant *Fortune* to any number of people involved, lasting the entire day
-  - >  **Fortune** : Re-roll a '1' on a die you roll. Fortune is lost after use.
-
+  >  **Fortune** : Re-roll a '1' on a die you roll. Fortune is lost after use.
 - **Bestow** — T1  ❂Benediction (Basic Spell)
   - Temporarily transfer one property from the caster to one willing character the caster can see, or from that target to the caster. Either party can cancel the effect at will. Any two characters can only have one 'Bestowed' effect between them at once.
   - [◇] Transfer any temporary ongoing effect (of the same Tier or lower). The caster can choose whether to transfer 'Focus' from ongoing effects.
@@ -115,4 +113,6 @@
     - Half damage taken from Falls, Collision, and Hazards (rounded down)
     - Gain *Fortune* on any directly related rolls
     - Ignore the penalty from Strain while working towards that goal (up to 2 Strain ignored at once)
-  - > **Unopposed:** Your actions are not in direct competition with other living entities. You are not attacking or being attacked, and no sentient entity that is aware of you would wish for you to fail at this specific task.
+  > **Unopposed:** Your actions are not in direct competition with other living entities. You are not attacking or being attacked, and no sentient entity is present and aware of you that would wish for you to fail at this task.
+
+---
