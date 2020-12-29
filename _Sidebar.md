@@ -12,6 +12,7 @@
 ### Magic
 
 - [☁Air](magic-air)
+- [[◭Earth|magic-earth]]
 - [🜂Fire](magic-fire)
 - [🗲Lightning](magic-lightning)
 - [ΩVoid](magic-void)
