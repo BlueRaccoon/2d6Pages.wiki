@@ -62,9 +62,7 @@
   - *A gift from Uma Rue after winning a Circuit match against a Stone Sentinel*
 
 
----
-
-#### Other
+<details><summary><b><big> Trinkets and Other Items </big></b> </summary>
 
 - Unknown Rod - `T2 Artifact ???` — An unidentified magic rod, found in a cart full of skeletons
 - Important Suit — Lyra's old suit (Light ⛊0; Important-Looking)
@@ -82,12 +80,11 @@
 - Mysterious Doll from Ahriman
 - 3 T1 Anima Essence
 - 3 T1 Void Essence
-
 ---
-
 - A Gaes, born of a promise made to a queen
 - Several roommates in your mind: Oz (Spiritwood Mushroom), Ide (Hinter Warrior), Santello (Knowledge Enthusiast)
 - The name *'Ludontis'*
+</details>
 
 ## Techniques
 
