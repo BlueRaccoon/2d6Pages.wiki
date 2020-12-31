@@ -153,3 +153,22 @@
 - [↻] Have the Monolith spring up in front of an ally, acting as a Shield for `Skill+Tier` Damage against a single attack, trap, or hazard.
 
 </details>
+
+<details><summary> <b> Spell Forms </b> </summary>
+
+- **[[Dash Form|sf-dash]]**
+- **Catapult** — `T1 ◭Earth` (Dash Form)
+  - [◆] Launch yourself or a nearby target standing on earth, causing `Throw 1/Tier`. Unwilling targets roll `♣♠Perception vs Tier`
+  - **Enhanced :** Launch up to 2 additional targets
+  - **Enhanced :** Launch a Medium or smaller object; roll `♥♦Aim` to make a Ranged Attack at Medium Range, hitting a target for `2(3) +♟Size` Blunt damage to the target and the object.
+- **Slipstream** — `T1 ⇆Distortion` (Dash Form)
+  - [◇] Slip through a curtain-like portal leading to a space you can see (Short range; ~5m/Tier).
+    - Slipping through the portal does not count as Movement (triggering Reactions, Hazards, etc) and can bring you into Close Quarters or Cover in an area.
+    - The portal closes immediately, and nothing Medium (`♟3`) or larger can accompany you.
+  - **Enhanced:** If Grabbed or Restrained, use your Spell Roll to attempt  escape
+  - **[↻] Enhanced**: Attempt to slip through a portal to evade an attack (Melee, Ranged, or Brawl). If your Spell Roll is greater than the Attack Roll, you may warp somewhere else in the same area to escape the attack
+- **Mirror Step** — `T1 🜛Illusion` (Dash Form)
+  - [◇] An illusory copy of yourself sprints out, moving up to `Tier` times (triggering Reactions, some Hazards, etc.)
+  - **Enhanced:** The Illusory Copy makes a Melee Attack (using your Spell Roll). dealing `Tier(Skill)` Pain damage (potentially causing Overwhelmed).
+
+</details>
