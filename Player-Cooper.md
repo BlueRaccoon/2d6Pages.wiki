@@ -54,11 +54,9 @@
   - *A black mantle with blue inlay, embroidered with "Ten Fletched" along the hem. While in motion, creates an illusion of being filled with arrows.* Allows casting Slipstream at T1 or T2
   - [◇] Slip through a momentary portal, warping 1 Area/Tier (roughly 5m)
 - **CommStone [T3]** — Communication Stone with Aethernet connection. Hands-free (telepathic). Previous owner died dramatically.
-- **Bear Trap** [T2] Trap - Set up a Trap (Single use, `♦Security vs ♦Security/Perception`)
+- **Bear Trap** [T2] — Set up a [Trap](Hazards#Traps) (`♦Security vs ♦Security/Perception`, `2+1d6` Slash/Crush Damage + "Grab" on hit)
 
----
-
-#### Special Arrows
+<details> <summary> <b> Special Arrows </b> </summary>
 
 - **Armor Piercing Arrows** — Pierce[1] - *Each point of Armor blocks 1 less damage*
 - **Bomb Arrows** — Bomb[T1] - [◇] Light 1-3 Fuses; Arrows explode next round, dealing 1+1d6 damage each over an area (reduced by `♣+Perception`)
@@ -68,6 +66,7 @@
 - **Portal Arrows [T2]** — Arrows that enter tiny portals, allowing them to ignore cover or fire through walls (you must still know the location of your target)
 - **Illusory Rain Arrows [T2]** — When fired, creates a convincing illusion of a hail of arrows over a Large Area, dealing 2+2d6 Pain Damage (Reduced by `♦+Will`). May panic enemies.
 - **Paralytic [T2]** — Cause Paralysis on Injury or Crit (`♣Endure vs T2`). More effective on unsuspecting targets.
+</details>
 
 ---
 
@@ -105,36 +104,27 @@
 
 ---
 
-- `[-]` **Bank Shot** 
-  - When making a Ranged Attack, you can perform a Bank Shot (`Difficulty+1`). If the attack is reduced by Shield or Armor (or if targeting an object), you can hit another nearby target with the same attack.
+- **[–] Bank Shot** — When making a Ranged Attack, you can perform a Bank Shot (`Difficulty+1`). If the attack is reduced by Shield or Armor (or if targeting an object), you can hit another nearby target with the same attack.
+- **[–] Critical Shot** — On any Ranged Attack, you can perform a Critical Shot (`Difficulty+1`). If the attack is reduced by Shield or Armor (or if targeting an object), you can hit another nearby target with the same attack.
   - *(Trained in trick shooting by a crazy bastard in the DianJing)*
-- `[-]` **Critical Shot**
-  - On any Ranged Attack, you can perform a Critical Shot (`Difficulty+1`). That attack deals extra damage equal to the Tier rolled.
-- `[◇]` **Aim** 
-  - Take careful aim at a target. The next Ranged Attack you make against that target has `Difficulty-1`
-- `[◇]` **Snapfire**
-  - Make a Ranged Attack with Disadvantage, disregarding any "Planted" requirements
-- `[◇]` **Focus**
-  - Gain an additional ↻Reaction for this round
-  - *(Trained in Concentration with Miror Knight Isabella)*
-- `[◇]` **Nimble**
-  - Choose 2 of the following: Move, Hide, Take Cover, Reload[◇], Stand Up, or attempt to Escape a Grab/Restraint
+- **[◇] Aim** — Take careful aim at a target. The next Ranged Attack you make against that target has `Difficulty-1`
+- **[◇] Snapfire** — Make a Ranged Attack with Disadvantage, disregarding any "Planted" requirements
+- **[◇] Focus** — Gain an additional ↻Reaction for this round
+  - *(Trained in Concentration with Mirror Knight Isabella)*
+- **[◇] Nimble** — Choose 2 of the following: Move, Hide, Take Cover, Reload[◇], Stand Up, or attempt to Escape a Grab/Restraint
   - *(Trained in Agility with Goblin Cult)*
-- `[◇]` **Prepared** 
-  - Gain Advantage on Initiative next round. On the first round of a Conflict (if you are not suprised), also gain Advantage on Initiative
+- **[◇] Prepared** — Gain Advantage on Initiative next round. On the first round of a Conflict (if you are not surprised), also gain Advantage on Initiative
   - *(Trained in ambush readiness by a Saltstalker and Spirit Fox)*
-- `[◇◇]` **Stable Step**
-  - Carefully Move without breaking *Guard, Planted,* or other effects that are typically lost while moving. Does not trigger Hazards. (Can activate as Action)
-- `[◆]` **Sharpshooter** [Stance]
-  - Each round, choose an area you can see to Guard with a Ranged Weapon. You can make ↻Free Attacks against any target that enters, leaves cover, or moves within that area.
+- **[◇◇] Stable Step** — Carefully Move without breaking *Guard, Planted,* or other effects that are typically lost while moving. Does not trigger Hazards. (Can activate as ◆Action)
+- **[◆] Sharpshooter** [Stance] — Each round, choose an area you can see to Guard with a Ranged Weapon. You can make ↻Free Attacks against any target that enters, leaves cover, or moves within that area.
   - You can declare a Large Area or two different areas, but attacks have `Difficulty+1`
   - Like Guard, this effect is broken when you Move.
+- > In Progress: Clearshot [1/6] *(Allow enemies to be 'Exposed' when surrounded by allies)*
 
-- *In Progress: Clearshot [1/6]*
+> **Flurry Attack**: After attacking, make an additional attack by re-rolling the highest die and using the new result   
+> **Stance** : A special ongoing effect. You can only have 1 stance at a time. Stances are broken if you are Knocked Down.  
+> **Shot Difficulty** : The Tier you must roll to hit with a Ranged Attack. Based on  distance. Modified by cover, size, and other factors  
+> **Hazard** : [TBA] Environmental hazards that make an area trecharous; Movement through an area with Hazards risks triggering them   
 
-> • Flurry Attack: After attacking, make an additional attack by re-rolling the highest die and using the new result
-> • Stance : A special ongoing effect. You can only have 1 stance at a time. Stances are broken if you are Knocked Down.
-> • Shot Difficulty : The Tier you must roll to hit with a Ranged Attack. Based on  distance. Modified by cover, size, and other factors
-> • Hazard : [TBA] Environmental hazards that make an area trecharous; Movement through an area with Hazards risks triggering them
 
 
