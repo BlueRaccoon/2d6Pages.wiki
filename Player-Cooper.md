@@ -105,8 +105,8 @@
 ---
 
 - **[–] Bank Shot** — When making a Ranged Attack, you can perform a Bank Shot (`Difficulty+1`). If the attack is reduced by Shield or Armor (or if targeting an object), you can hit another nearby target with the same attack.
-- **[–] Critical Shot** — On any Ranged Attack, you can perform a Critical Shot (`Difficulty+1`). If the attack is reduced by Shield or Armor (or if targeting an object), you can hit another nearby target with the same attack.
   - *(Trained in trick shooting by a crazy bastard in the DianJing)*
+- **[–] Critical Shot** — On any Ranged Attack, you can perform a Critical Shot (`Difficulty+1`). That shot deals +1 Damage per Tier rolled
 - **[◇] Aim** — Take careful aim at a target. The next Ranged Attack you make against that target has `Difficulty-1`
 - **[◇] Snapfire** — Make a Ranged Attack with Disadvantage, disregarding any "Planted" requirements
 - **[◇] Focus** — Gain an additional ↻Reaction for this round
