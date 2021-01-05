@@ -18,7 +18,7 @@
 ### Skills
 - `[3]` Fight
 - `[2]` Stealth • Perception
-- `[1]` Aim • Survival • ???
+- `[1]` Aim • Survival •Endure
 
 ### Gear
 
