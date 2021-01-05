@@ -20,6 +20,7 @@
 - [[⚉Anima|magic-anima]]
 - [[❂Benediction|magic-benediction]]
 - [🜛Illusion](magic-illusion#Basic-Spells)
+- [[⛯Scry|Magic-Scry]]
 
 - - -
 
