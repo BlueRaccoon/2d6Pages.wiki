@@ -29,7 +29,7 @@
   - `[⚂⚃+8]` – `[Medium Range]` – `4(♠) Piercing Damage`
   - **Planted[◇]** – A ◇Minor Action must be spent standing still and carefully aiming before use. Once planted, you can continue firing until moving, being knocked down, or being Disrupted.
 - **Longbow** — 2-Handed Ranged Weapon – ♣♠Aim
-  - `[⚂⚃+8]` – `[Long Range]` – `4(♠) Piercing Damage`
+  - `[⚂⚃+8]` – `[Long Range]` – `5(♠) Piercing Damage`
   - **Planted[◆]** – An ◆Action (or two ◇Minor Actions) must be spent standing still and carefully aiming before use. Once planted, you can continue firing until moving, being knocked down, or disrupted.
 - **Dagger** —  1-Handed Close Weapon – ♠Fight
   - `[⚂⚃+7]` – `[Close Quarters]` – `3(♠) Pierce/Slash Damage`
