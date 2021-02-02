@@ -9,7 +9,7 @@
 **✚Health :**  9   
 **⛊Armor :**  2 *Reinforced* (+1 with Mask)  
  **⤩Defense :**  13 (11) (*↻Parry: 15*)  
-**Mana** – [ΩVoid  2]
+**Mana** – [ΩVoid  4]
 
 ## Skills
 
