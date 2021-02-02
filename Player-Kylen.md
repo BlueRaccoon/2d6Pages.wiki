@@ -16,13 +16,15 @@
 
 |          |              **Skills (1/3/4/5)**              |
 | :------: | :--------------------------------------------: |
-| ***+4*** |                     Fight                      |
-| ***+3*** |             Ingenuity • Knowledge • **ΩVoid**   |
+| ***+4*** |                     Fight • **ΩVoid**                     |
+| ***+3*** |             Ingenuity • Knowledge • ???   |
 | ***+2*** |        Will • Arcane • Aim • Presence   |
 | ***+1*** | Athletics • Finance • Empathy • Perception • ??? |
 
 **Specialty :** Gadgets   
 *(Specialties can be used in place of Skills when the subject of your specialty is involved)*
+
+**Signiature Move :** [TBA]
 
 ## Gear
 
