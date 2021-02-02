@@ -110,8 +110,8 @@ On Crit, the Tier counts as 1 higher
 
 ## Magic
 
-- **Mana**: ΩVoid[2]
-- **Schools**: ΩVoid [⚂⚃+5]
+- **Mana**: ΩVoid[4]
+- **Schools**: ΩVoid [⚂⚃+7]
 - **Forms**: Basic Spells; Obscura; *Pact
 
 ### Void
