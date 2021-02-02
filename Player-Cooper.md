@@ -15,13 +15,15 @@
 
 |          |               **Skills (1/3/4/5)**               |
 | :------: | :----------------------------------------------: |
-| **+4** |                       Aim                        |
+| **+4** |                       Aim • ????                  |
 | **+3** |           Security • Survival • Fight            |
 | **+2** |     Athletics • Endure • Presence • Stealth      |
 | **+1** | Finance • Knowledge • Perception • ????? • ????? |
 
 **Specialty :**  Cooking   
 *(Specialties can act as +2 Skills when the subject of your specialty is involved)*
+
+**Signature Move: Hold my Danish :** `[Stunt]` Declare you are using your Signature Move to get a special Initiative Card, during which you take a pre-determined set of actions: **◇◇Plant + ◆Sharpshooter**
 
 ## Gear
 
