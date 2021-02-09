@@ -16,9 +16,9 @@
 
 |          |              **Skills (1/3/4/5)**              |
 | :------: | :--------------------------------------------: |
-| ***+4*** |                     Fight • **ΩVoid**                     |
-| ***+3*** |             Ingenuity • Knowledge • ???   |
-| ***+2*** |        Will • Arcane • Aim • Presence   |
+| ***+4*** |                     Fight • **ΩVoid**        |
+| ***+3*** |             Ingenuity • Knowledge • Arcane   |
+| ***+2*** |        Will • Aim • Presence • ????  |
 | ***+1*** | Athletics • Finance • Empathy • Perception • ??? |
 
 **Specialty :** Gadgets   
