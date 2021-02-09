@@ -92,9 +92,9 @@
 
 __**Shadow Cloak**__ [T2-Mantle Form] [Action - Focus]
 Your shadow covers your shoulders like a cloak. When a living thing intends to cause you damage, you may take take `[1d6+T]` Mental damage, (Reduced by Will). If you do, your aggressor's shadow reaches to attack them, dealing `[1d6+T]` Mind or Rending Damage (Reduced by Will).
-• As long as your aggressor has a Shadow, they can be attacked no matter where they are, or whether you are aware of them. Traps and hazards intentionally laid to cause harm also qualify.
-• Targets with no shadow, with imbued shadows, or in areas with perfectly even diffuse lighting are unaffected.
-• The retaliation does not require a Reaction (or even full awareness). It can be made again each time you would take damage (as long as it can be considered an act of aggression from someone else).
+- As long as your aggressor has a Shadow, they can be attacked no matter where they are, or whether you are aware of them. Traps and hazards intentionally laid to cause harm also qualify.
+- Targets with no shadow, with imbued shadows, or in areas with perfectly even diffuse lighting are unaffected.
+- The retaliation does not require a Reaction (or even full awareness). It can be made again each time you would take damage (as long as it can be considered an act of aggression from someone else).
 
 
 ---
