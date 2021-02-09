@@ -105,7 +105,7 @@ On Crit, the Tier counts as 1 higher
   - Once an object has been combined, it can be extricated again with the same roll. Tinkering can only combine 2 objects; it can't add another object to an already tinkered object.
   - Gain Advantage on this roll if spending 15 minutes or more on the process.
 - **[↻] Parry** – Gain ⤩Defense+2 against a single attack *(Gained by training under Mirror Knight Isabella)*
-
+- **[↻] Riposte** - Retaliate when an attack misses you
 > **Stunts** *can be used 1/Day, and don't require ◆Action/◇Minor/↻Reactions to perform during Conflicts*
 
 ## Magic
@@ -130,6 +130,8 @@ On Crit, the Tier counts as 1 higher
 - **Pact** – T? Void (Ritual Form) – [Link](Form-Ritual#Pact)
   - Make contact with a Dark Entity to ask a favor. Take 2d6 Mental dmg/Tier, +1d6 each time cast in a month
   - Mitigate damage with Ritual (2/hr spent; 3/Tier of material; 1d6 per extra participant)
+
+
 
 # Gizmit
 
@@ -168,8 +170,6 @@ On Crit, the Tier counts as 1 higher
 
 
 ---
-
-
 
 ### Balance Patch Notes (11/9)
 
