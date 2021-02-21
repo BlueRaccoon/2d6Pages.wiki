@@ -53,6 +53,21 @@ If a character has *Extrasense* or otherwise heavily relies on a sense not simul
 
 *( TBA — Disguise a large area with a massive illusion that you control, allowing you to seemingly bend space and time for those within it )*
 
+
+
+
+
+- **Mindscape** — `[🜛Ill:T4]` (Basic Spell)
+  - `[◆◇Act]+Focus` Create a massive, encompassing illusion over a large space (such as a large building, one floor of a castle, ~5 acres of outdoor space, etc). 
+  - **Disguise Everything**: All objects can be shaped as though using the Disguise spell (with all senses). Living beings can't be created or concealed, but can also be Disguised in the same way.
+  - **Respond to Targets**: The caster can't automatically see everything happening in the mindscape, but the environment can be made to change and effects can occur in response to certain stimulus (such as 'Giggling sounds when someone approaches this door)
+  - **Stretch Time/Space**: A space can be made disorienting, causing those inside to lose track of time, orientation, or position, and making spaces seem larger or smaller than they are. When affected by this, inhabitants roll `♦♥Survival vs Tier` to resist the effects
+  - **Cause Pain**: The space can create illusory dangers, causing no more than `Td6` Pain damage per round over an area. If a target would be Injured (and the first time they would take damage), targets may roll `♥♦Awareness` to see through the spell. Otherwise, targets sustain a "False Injury" which recovers after the effects of the spell wear off.
+  - **Change Speech**: You can cause words spoken by an affected individual (as well as their expression and demeanor) to change to fit your needs. Each time you do this, the listener may roll `♥♦Empathy|Network` and the speaker may roll `♥Presence` to notice or resist the effect
+  - **Single Delusion**: Alternatively, the caster may use this spell on a single target, changing the environment in a way that only they can see (and filling in needed details from the target's own mind). That target immediately rolls `♦♥Survival vs Tier` to resist the spell, in addition to normal saves later.
+
+
+
 ### [T5] Falsehood
 
 *( TBA — "Create a self-sustaining illusion that acts independently and seems real to all who perceive it" )*
