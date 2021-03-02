@@ -19,7 +19,7 @@
 | ***+4*** |                     Fight • **ΩVoid**        |
 | ***+3*** |             Ingenuity • Knowledge • Arcane   |
 | ***+2*** |        Will • Aim • Presence • ????  |
-| ***+1*** | Athletics • Finance • Empathy • Perception • ??? |
+| ***+1*** | Athletics • Finance • Empathy • Awareness • ??? |
 
 **Specialty :** Gadgets   
 *(Specialties can be used in place of Skills when the subject of your specialty is involved)*
@@ -69,7 +69,7 @@ On Crit, the Tier counts as 1 higher
 - **Void Iron Mask** — T1 Headgear
   - +1⛊ Armor; Obscures Face;
   - **Frightening** - Advantage on attempts to intimidate or frighten
-  - **Muffled** - Perception is *Locked* (treated as 0), and Perception Rolls have Disadvantage while worn.
+  - **Muffled** - Awareness is *Locked* (treated as 0), and Awareness Rolls have Disadvantage while worn.
 - **Voidshell Garb** — T2 Light Armor [Void] – Improved "Specialist's Garb"
   - **2⛊ +Reinforced** (Reinforced Armor returns when Injured)
   - **Mindshell** – The armor provides mental insulation; you may use Armor/Shield on Mental Damage
@@ -86,7 +86,7 @@ On Crit, the Tier counts as 1 higher
 - **Embershape Lighter** [T1 Artifact:Fire] : Allows casting Embershape as though with +1 Fire skill (T0 Basic Fire spell)
 - **Oil Bombs** [T0 Alchemy/Gadget] : Throwable bottles of oil. Create Difficult Terrain in an area. Ignites into T1 Fire Hazards when Fire Damage is dealt in the area.
 - **Flame Cartridges** [T1 Alchemy/Gadget]: ◇Minor Action to ignite a weapon with Modular or Reload. For 5 minutes, that weapon Ignites targets on Crit.
-- **Ramshackle Bombs** [T1 Gadget] : ◇Minor Action to light up to 3 fuses, causing the bombs to explode on a later round. Bombs deal 1+1d6 damage per bomb in an area (reduced by ♣Perception), and count as Siege weapons (ignoring damage resistance of most structures)
+- **Ramshackle Bombs** [T1 Gadget] : ◇Minor Action to light up to 3 fuses, causing the bombs to explode on a later round. Bombs deal 1+1d6 damage per bomb in an area (reduced by ♣Awareness), and count as Siege weapons (ignoring damage resistance of most structures)
 - **Smokebombs** [T1 Gadget] : ◇Minor Action to activate a smokebomb, filling an area with obscuring smoke. Everyone in the area becomes *Blind* and *Hidden*, and has Cover against Ranged Attacks. The smoke lasts 30 Seconds.
 - **Snapbangs** [T1 Gadget] : ◇Minor Action to throw a Snapbang, causing a bright flash and loud bang. Everyone in the affected area rolls ♦Endure/Will (vs T1) or becomes *Overwhelmed* this round
 - **Tinker's Crowbar** [T1 Gadget]: Once/day, the holder may roll ♣Ingenuity to attempt to remove/disable any mundane lock, or to safely pry loose one part of a larger object without damaging it or the base object. The difficulty is typically the Tier of the object or lock.
@@ -125,7 +125,7 @@ On Crit, the Tier counts as 1 higher
 - **Transgression**  — T2 Void (Basic Spell) — [Link](Magic-Void#Transgression)
   - [◆f] Call upon and bind a dark spirit to a shadow (Anger, Spite, Resent, Pain, Fear, Avarice, Other)
 - **Unknow** – T2 Void (Obscura Form) — [Link](Form-Obscura#Unknow)
-  - Cause something to be Unknowable – others must roll `♦Will/Knowledge/Perception` to remember/discover, taking `Td6` Mental damage on fail or causing `T+Td6` to the caster on success. 
+  - Cause something to be Unknowable – others must roll `♦Will/Knowledge/Awareness` to remember/discover, taking `Td6` Mental damage on fail or causing `T+Td6` to the caster on success. 
   - Can specify exceptions, people unaffected by spell
 - **Pact** – T? Void (Ritual Form) – [Link](Form-Ritual#Pact)
   - Make contact with a Dark Entity to ask a favor. Take 2d6 Mental dmg/Tier, +1d6 each time cast in a month
@@ -162,11 +162,11 @@ On Crit, the Tier counts as 1 higher
   - [◆] Magnetize two touched metal objects
   - [↻] Deal 2 Shock damage (`🗲-1`) to something in contact
 - **Lightning Bolt** — T2 Lightning (Basic) – [Link](Magic-Lightning#Lightning-Bolt)
-  - [◆◇] Deal `🗲+Td6` damage in a beam, hitting one target/area in a line (Damage reduced by `♣+Perception`). Disrupt on dealing damage; Stun on injury
+  - [◆◇] Deal `🗲+Td6` damage in a beam, hitting one target/area in a line (Damage reduced by `♣+Awareness`). Disrupt on dealing damage; Stun on injury
 - **Arc Spark** — T1 Lightning (Unique)
   - [◆◇] Make a Ranged Attack (Medium Range) dealing `🗲(1d6)` Shock damage; Cast against a new target on Crit
 - **Thunderjump** — T1 Lightning (Unique)
-  - [◆] Fly 1/Tier, leaping up to 5m in the air (ignore Terrain/Reaction). Deal `🗲+Td6` damage  reduced by `♣+Perception` to one area, (either the area you jumped from or the one you jumped to). Stuns on Injury.
+  - [◆] Fly 1/Tier, leaping up to 5m in the air (ignore Terrain/Reaction). Deal `🗲+Td6` damage  reduced by `♣+Awareness` to one area, (either the area you jumped from or the one you jumped to). Stuns on Injury.
 
 
 ---
