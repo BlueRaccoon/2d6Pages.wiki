@@ -17,8 +17,8 @@
 | :------: | :----------------------------------------------: |
 | **+4** |                       Aim • ????                  |
 | **+3** |           Security • Survival • Fight            |
-| **+2** |     Athletics • Endure • Presence • Stealth      |
-| **+1** | Finance • Knowledge • Perception • ????? • ????? |
+| **+2** |     Athletics • Endure • Presence • Discretion  |
+| **+1** | Finance • Knowledge • Awareness • ????? • ????? |
 
 **Specialty :**  Cooking   
 *(Specialties can act as +2 Skills when the subject of your specialty is involved)*
@@ -56,12 +56,12 @@
   - *A black mantle with blue inlay, embroidered with "Ten Fletched" along the hem. While in motion, creates an illusion of being filled with arrows.* Allows casting Slipstream at T1 or T2
   - [◇] Slip through a momentary portal, warping 1 Area/Tier (roughly 5m)
 - **CommStone [T3]** — Communication Stone with Aethernet connection. Hands-free (telepathic). Previous owner died dramatically.
-- **Bear Trap** [T2] — Set up a [Trap](Hazards#Traps) (`♦Security vs ♦Security/Perception`, `2+1d6` Slash/Crush Damage + "Grab" on hit)
+- **Bear Trap** [T2] — Set up a [Trap](Hazards#Traps) (`♦Security vs ♦Security/Awareness`, `2+1d6` Slash/Crush Damage + "Grab" on hit)
 
 <details> <summary> <b> Special Arrows </b> </summary>
 
 - **Armor Piercing Arrows** — Pierce[1] - *Each point of Armor blocks 1 less damage*
-- **Bomb Arrows** — Bomb[T1] - [◇] Light 1-3 Fuses; Arrows explode next round, dealing 1+1d6 damage each over an area (reduced by `♣+Perception`)
+- **Bomb Arrows** — Bomb[T1] - [◇] Light 1-3 Fuses; Arrows explode next round, dealing 1+1d6 damage each over an area (reduced by `♣+Awareness`)
 - **Armor Piercing Bomb Arrows** — Pierce[1]+Bomb[T1] *(Jury Rigged by Kylen)*
 - **Ironball Arrows** — Arrows tipped with heavy iron balls. Shot Difficulty+1; Siege; Can shoot "Rail Thin" Targets (such as Skeletons, Brooms, Snakes, etc) without Disadvantage.
 - **Chain Arrows** — Sturdy arrows that lodge into targets. A length of chain can be hooked on before firing. Shot Difficulty+1
