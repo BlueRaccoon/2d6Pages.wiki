@@ -12,4 +12,8 @@ Welcome to the 2d6Pages wiki!
 | Lightning | Transmutation |    Scry     |
 |   Water   |     Void      |   Spirit    |
 
-
+```
+☁AIR ◭ERT 🜂FIR ❆ICE 🗲LIT ☂WAT
+☄BAL ⇆DIS ⚝ENC ⛓SOL ⚖TRN ΩVOI
+⚉ANI ❂BEN ♜CHN 🜛ILL ⛯SCR ☯︎SPR
+```
