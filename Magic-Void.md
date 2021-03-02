@@ -96,5 +96,6 @@ Your shadow covers your shoulders like a cloak. When a living thing intends to c
 - Targets with no shadow, with imbued shadows, or in areas with perfectly even diffuse lighting are unaffected.
 - The retaliation does not require a Reaction (or even full awareness). It can be made again each time you would take damage (as long as it can be considered an act of aggression from someone else).
 
-
+__**DARK WINDOW**__ [Void T1 | ??? FORM] [Action]
+- Open a window into the Void in a nearby space (Long range); [Delayed Blast] Draw an initiative card; the next time that card would come around (including next round), jarring screams ring out, dealing 1d6 Mental Damage in the area (Reduced by Will/Pres). You restore Health equal to the damage dealt, and you can recover Strain if the damage would injure or incapacitate others. For every Tier above 1, create another window (with another Initiative Card)
 ---
