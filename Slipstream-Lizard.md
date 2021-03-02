@@ -13,7 +13,7 @@
 ### Skills
 - `[4]` Athletics
 - `[3]` Survival • **⇆Distortion**
-- `[2]` Stealth • Perception • *Beast*
+- `[2]` Discretion • Awareness • *Beast*
 - `Specialty`: Pilfering
 
 ### Enlarged Stats
