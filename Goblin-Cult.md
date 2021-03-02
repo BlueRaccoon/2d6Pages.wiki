@@ -17,7 +17,7 @@
 
 ### Skills
 - `[3]` Fight
-- `[2]` Stealth • Perception
+- `[2]` Discretion • Awareness
 - `[1]` Aim • Survival •Endure
 
 ### Gear
@@ -64,7 +64,7 @@
 
 ### Skills
 - `[3]` **❂Benediction**
-- `[2]` Stealth • ???
+- `[2]` Discretion • ???
 - `[1]` Fight • Aim  • ???
 
 ### Gear
