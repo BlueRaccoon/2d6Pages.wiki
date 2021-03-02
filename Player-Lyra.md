@@ -20,9 +20,9 @@
 |          |             **Skills (1/3/4/5)**              |
 | :------: | :-------------------------------------------: |
 | ***+4*** |                 **🜛Illusion** • ????                 |
-| ***+3*** |       Empathy • Manipulate • Perception       |
+| ***+3*** |       Empathy • Manipulate • Awareness       |
 | ***+2*** | **⇆Distortion** • Finance • Presence • Charm  |
-| ***+1*** | **◭Earth** • Network • Stealth • Arcane • ??? |
+| ***+1*** | **◭Earth** • Network • Discretion • Arcane • ??? |
 
 **Specialty :** Beasts, Animates, Void Creatures  
 *(Specialties can be used in place of Skills when the subject of your specialty is involved)*
@@ -118,7 +118,7 @@
 
 - [◆f] Create a real-seeming illusion involving up to `Tier-1` senses in a space you can see.
 - As long as you can see the illusion, you can have it react appropriately to the environment (moving around obstacles, reacting to events, etc).
-- You can have the illusion move, change, and take action as you see fit (though having it act impossibly may lead to others rolling `♦Perception` to spot it). During *Conflict*, having the illusion act takes a ◇Minor Action.
+- You can have the illusion move, change, and take action as you see fit (though having it act impossibly may lead to others rolling `♦Awareness` to spot it). During *Conflict*, having the illusion act takes a ◇Minor Action.
 - A Mirage has trouble disguising or altering existing characters or objects; attempts to do so may result in features being misaligned or otherwise subtly wrong.
 
 **[Disguise](Magic-Illusion#[T2]-Disguise)** — T2 🜛Illusion (Basic Spell)
@@ -131,8 +131,8 @@
 **[Delusion](Magic-Illusion#[T3]-Delusion)** — T3 🜛Illusion (Basic Spell)
 
 - [◆f] Create a special illusion involving `Tier+1` Senses. Anyone perceiving the illusion fills in details about it from their own mind, expectations, and memory (as though involuntarily making the illusion themselves). Viewers will rationalize the illusion as real. You can target one specific individual or have the illusion be visible to everyone (though it will be different for each individual who sees it)
-- If the illusion is alarming, unexpected, or suspicious, viewers roll `♦Will/Perception` to resist the effects (recognizing the illusion and rendered immune to it). Viewers can roll again if they closely inspect the delusion, or if they see an unexplained contradiction.
-- If the illusion simulates Touch, it can deal up to `1d6+Tier` Pain Damage in a round *(Pain can't be blocked, but does not injure)*. If the damage does not make sense for the illusion, targets can roll `♦Will/Perception` again to recognize it.
+- If the illusion is alarming, unexpected, or suspicious, viewers roll `♦Will/Awareness` to resist the effects (recognizing the illusion and rendered immune to it). Viewers can roll again if they closely inspect the delusion, or if they see an unexplained contradiction.
+- If the illusion simulates Touch, it can deal up to `1d6+Tier` Pain Damage in a round *(Pain can't be blocked, but does not injure)*. If the damage does not make sense for the illusion, targets can roll `♦Will/Awareness` again to recognize it.
 
 **[Mindscape](Magic-Illusion#[T4]-Mindscape)** — T4 🜛Illusion (Basic Spell)
 - *( TBA — Disguise a large area with a massive illusion that you control, allowing you to seemingly bend space and time for those within it )*
@@ -160,7 +160,7 @@
 
 - **[[Dash Form|sf-dash]]**
 - **Catapult** — `T1 ◭Earth` (Dash Form)
-  - [◆] Launch yourself or a nearby target standing on earth, causing `Throw 1/Tier`. Unwilling targets roll `♣♠Perception vs Tier`
+  - [◆] Launch yourself or a nearby target standing on earth, causing `Throw 1/Tier`. Unwilling targets roll `♣♠Awareness vs Tier`
   - **Enhanced :** Launch up to 2 additional targets
   - **Enhanced :** Launch a Medium or smaller object; roll `♥♦Aim` to make a Ranged Attack at Medium Range, hitting a target for `2(3) +♟Size` Blunt damage to the target and the object.
 - **Slipstream** — `T1 ⇆Distortion` (Dash Form)
