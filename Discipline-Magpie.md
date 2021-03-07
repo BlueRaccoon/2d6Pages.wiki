@@ -34,7 +34,7 @@ When you would gain a Technique from this discipline, you may instead start a "C
   - Attempts to steal, spy on, or even discern if you have a particular item are opposed by your **♦Ingenuity/Security**. Magical effects spying on or targeting objects in your stash automatically fail if the **Tier** is less than your **Ingenuity/Security**.
   - Your stash can contain one **Massive** object without encumbering you, though it will be visibly sticking out from your stash.
 - **Specialist Stockpile** `[Stash]`    
-  You keep an inexhaustible supply of your favorite items on hand. Choose a Tier-0/1 item related to your **Specialty** (one that you somehow have access to). You have an endless collection of subtly different variations of that item in your stash (the collection takes up about as mush room as 10 of that object)
+  You keep an inexhaustible supply of your favorite items on hand. Choose a Tier-0/1 item related to your **Specialty** (one that you somehow have access to). You have an endless collection of subtly different variations of that item in your stash (the collection takes up about as much room as 10 of that object)
   - Given access to 10 or more of an item related to your **Specialty**, you can add that type of item to your stockpile (or trade out an old one). You can have as many types of items as your highest **Skill**.
   - In extreme cases (stranded in a desert, catering a banquet, supplying an army, etc) you may need to roll **♦Finance/Ingenuity** to determine how long your stash holds out before you run low.
 - **Luxury Luggage** `[Stash]`   
