@@ -82,19 +82,19 @@ When you would learn a Technique from this discipline, you can instead learn a S
 
 ### Fabricate
 
-*Work in Progress*
+*[Work in Progress]*  Create an object or weapon using magic.
 
-- **Stone Object** `◭ERT`
-- **Ice Object** `❆ICE`
-- **Conjure Object**  `⇆DIS`
-- **Solid Object** `⛓SOL`
-- **Fabrication** `⚖TRN`
-- **Cursed Object** `ΩVOI`
-- **Trick Object** `🜛ILL`
+- **Stone Object** `◭ERT` : Create an object out of earth or stone
+- **Ice Object** `❆ICE` : Create an object out of magically-reinforced ice
+- **Conjure Object**  `⇆DIS` : Enchant an object to warps into your hand when needed.
+- **Solid Object** `⛓SOL` : Create an object out of raw magic. Requires Focus.
+- **Transmute Object** `⚖TRN` : Convert available materials into an object, or reshape an object into a new form.
+- **Cursed Object** `ΩVOI` : Strike a dark bargain to obtain a cursed object.
+- **Trick Object** `🜛ILL` : Create a convincing illusion of an object, or disguise an object as something else of similar size.
 
 ### Interfuse
 
-*Work in Progress*
+*[Work in Progress]* Imbue an item with magic power
 
 
 ---
