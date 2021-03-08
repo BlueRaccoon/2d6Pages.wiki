@@ -17,3 +17,8 @@ Welcome to the 2d6Pages wiki!
 ☄BAL ⇆DIS ⚝ENC ⛓SOL ⚖TRN ΩVOI
 ⚉ANI ❂BEN ♜CHN 🜛ILL ⛯SCR ☯︎SPR
 ```
+
+## Disciplines
+- [**Grifter**](Discipline-Grifter)
+- [**Scrapper**](Discipline-Scrapper)
+- [**Magpie**](Discipline-Magpie)
