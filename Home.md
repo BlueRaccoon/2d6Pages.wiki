@@ -19,6 +19,6 @@ Welcome to the 2d6Pages wiki!
 ```
 
 ## Disciplines
-- [**Grifter**](Discipline-Grifter)
+- [**Grifter**](Discipline-Grifter#Grifter)
 - [**Scrapper**](Discipline-Scrapper)
 - [**Magpie**](Discipline-Magpie)
