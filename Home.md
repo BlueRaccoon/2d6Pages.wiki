@@ -12,7 +12,7 @@ Welcome to the 2d6 wiki!
 | Lightning | Transmutation |    Scry     |
 |   Water   |     Void      |   Spirit    |
 
-<a href="/Magic-Air"> Air </a>
+<a href="Magic-Air"> Air </a>
 
 <!--
 ```
