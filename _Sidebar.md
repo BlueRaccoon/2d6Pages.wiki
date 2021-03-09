@@ -10,7 +10,7 @@
 - [Hazards](Hazards)
 - [[Actions (◆◇↻)|Basic-Actions]]
 
-### Magic
+### [Magic](Magic)
 
 - [☁Air](magic-air)
 - [[◭Earth|magic-earth]]
