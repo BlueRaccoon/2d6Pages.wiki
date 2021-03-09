@@ -22,7 +22,7 @@ Anyone can learn any of these schools, but no one can master all of them.
 - [<b>☁️ Air</b>](Magic-Air) <br> <em>
 Control the wind. Push and pull allies and enemies, create blistering whirlwinds, skate and leap inches above the ground, and eventually learn to fly. </em>
 - [<b>⛰️ Earth</b>](Magic-Earth) (unfinished) <br> <em>
-Shift and control the earth beneath your feet. (...) </em>
+Shift and control the earth beneath your feet. Control the terrain with walls and trenches, burst stone monoliths from the ground to intercept attacks and launch enemies, and eventually learn to swim through dirt and stone like water. </em>
 - [<b>🔥 Fire</b>](Magic-Fire) <br> <em>
 Manipulate fire. Create blasts and waves of fire, igniting enemies and slowly setting the area ablaze. Try to control an ever growing wildfire, steering it away from yourself and your allies. Consume your enemies in a massive blaze, while trying not to consume yourself. </em>
 - [<b>❄️ Ice</b>](Magic-Ice) (incomplete) <br> <em>
