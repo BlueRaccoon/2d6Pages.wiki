@@ -12,7 +12,18 @@ Welcome to the 2d6 wiki!
 | Lightning | Transmutation |    Scry     |
 |   Water   |     Void      |   Spirit    |
 
-<a href="Magic-Air"> Air </a>
+<details> <summary> <b> Magic Schools </b> </summary> </details>
+
+<table>
+<tr align=center>
+<th><a href="Magic-Air"> ☁️Air </a></th>
+<th><a href="Magic-Ballistic"> ☄️Ballistic </a></th>
+<th><a href="Magic-Anima"> 🪑Anima </a></th>
+</tr><tr>
+<td> <em>Control the wind. Push and pull allies and enemies, deflect and redirect projectiles, and even learn to fly.</em> </td>
+</tr>
+</table>
+
 
 <!--
 ```
@@ -22,7 +33,7 @@ Welcome to the 2d6 wiki!
 ```
 
 [`☁AIR` :cloud:Air](Magic-Air) • [`◭ERT` :mountain:Earth](Magic-Earth) • [`🜂FIR` :fire:Fire](Magic-Fire) • [`❆ICE` :snowflake:Ice](Magic-Ice) • [`🗲LIT` :zap:Lightning](Magic-Lightning) • [`☂WAT` :droplet:Water](Magic-Water)   
-[`☄BAL` :comet:Ballistic](Magic-Ballistic) • [`⇆DIS` :cyclone:Distortion](Magic-Distort) • [`⚝ENC` :sparkles:Enchant](Magic-Enchant) • [`⛓SOL` :chains:Solidics](Magic-Solidic) • [`⚖TRN` :balance_scale:Transmutation](Magic-Transmute) • [`ΩVOI` :candle:Void](Magic-Void)     
+[`☄BAL` :comet:Ballistic](Magic-Ballistic) • [`⇆DIS` :cyclone:Distortion](Magic-Distort) • [`⚝ENC` :sparkles:Enchant](Magic-Enchant) • [`⛓SOL` :chains:Solidics](Magic-Solidics) • [`⚖TRN` :balance_scale:Transmutation](Magic-Transmute) • [`ΩVOI` :candle:Void](Magic-Void)     
 [`⚉ANI` :chair:Anima](Magic-Anima) • [`❂BEN` :high_brightness:Benediction](Magic-Benedict) • [`♜CHN` :fist_oncoming:Channel](Magic-Channel) • [`🜛ILL` :crescent_moon:Illusion](Magic-Illusion) • [`⛯SCR` :nazar_amulet:Scry](Magic-Scry) • [`☯︎SPR` :yin_yang:Spirit](Magic-Spirit)
 -->
 
