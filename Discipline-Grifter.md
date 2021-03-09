@@ -4,9 +4,9 @@ Grifters are smooth talkers, negotiators, spies, and actors. They switch easily 
 
 ### Tips
 
-- Every grifter relies on a bit of **♥Heart** to really work their marks, though a bit of **♦Mind** in the right circumstance can go a long way too. Make sure you have at least a bit of **Charm, Presence, Theatrics, or Manipulate** to get the most out of your grifts, plus **Empathy, Networking, and Finance** can prepare you for any social situation.
-- Grifters don't learn many combat techniques, but that doesn't make them useless in a fight. A little bit of **Fight, Aim, or Athletics** turns any character into a fighter, and so can a bit of most **Schools of Magic**
-- For grifters uncomfortable with getting their hands dirty, a bit of **Discretion and Awareness** can keep you out of danger. Don't forget that during a Conflict, you can spend your turn with things like **Searching,** **Calling for Backup,** and attempting to **Influence** others.
+> - Every grifter relies on a bit of **♥Heart** to really work their marks, though a bit of **♦Mind** in the right circumstance can go a long way too. Make sure you have at least a bit of **Charm, Presence, Theatrics, or Manipulate** to get the most out of your grifts, plus **Empathy, Networking, and Finance** can prepare you for any social situation.
+> - Grifters don't learn many combat techniques, but that doesn't make them useless in a fight. A little bit of **Fight, Aim, or Athletics** turns any character into a fighter, and so can a bit of most **Schools of Magic**
+> - For grifters uncomfortable with getting their hands dirty, a bit of **Discretion and Awareness** can keep you out of danger. Don't forget that during a Conflict, you can spend your turn with things like **Searching,** **Calling for Backup,** and attempting to **Influence** others.
 
 ## Grifting
 
@@ -64,3 +64,6 @@ When you would learn a Technique from this discipline, you can instead learn a S
 - **Tracker** — T1 ⛯Scry (Pilfer) ; `◆Action +Focus` – Medium Range    
   Enchant one object you see, or one object on a target's person with a magical tracker. That target rolls **♦Awareness/Security vs Spell Roll** to notice the effect (Disadvantage if target has no reason to suspect they would be tracked). As long as you maintain Focus, you can tell exactly where that object is.   
   **Enhanced:** While you are within 10m of the object, you can see and hear from its perspective.
+
+## Obscura
+*(To-Do: transfer over to current version/format. [Legacy Version Here](https://htmlpreview.github.io/?https://github.com/BlueRaccoon/2d6Pages/blob/master/VS_Obscura.html) )*
