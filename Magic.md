@@ -2,11 +2,15 @@
 
 Magic pervades and flows through the world, and there are few who aren't touched by it in some small way. There are **18 Schools of Magic**, each one based on control of a different force that makes up the world. Anyone can develop skill in any of the schools, but no one can learn them all.
 
-When a character first choses their **Skills** and arranges their **Skill Pyramid**, in any slot that character would add a Skill they can instead add one of the **Schools of Magic**, developing their skill with that particular force. That character can then use the **Basic Spells** from that school (as long as the magic skill is at least equal to the spell's Tier). In addition, as that character grows, they can learn **Spell Forms**. Each Spell Form is a special kind of magic that works differently depending on what School is used to cast it.
+When a character first choses their **Skills** and arranges their **Skill Pyramid**, in any slot that character would add a Skill they can instead add one of the **Schools of Magic**, developing their skill with that particular force. That character can then use the **Basic Spells** from that school (as long as the magic skill is at least equal to the spell's Tier). 
+
+*(To Do: Better 'Spell Form' description, better Mana description)*
+
+In addition, as that character grows, they can learn new **Spell Forms**. Each Spell Form is a special kind of magic that changes based on the type of magic used to cast it. A character can cast any **Spell**
 
 Magic requires **Mana** from the appropriate school to cast. When a character learns a Magic School as a skill, they also gain a pool of Mana equal to that skill *(so having "**+3 Fire**" also gives **3 Fire Mana**)*. When a character casts a spell, they expend Mana equal to the Tier of the spell. A character can recover One Mana per hour of rest. *If a character has several pools of Mana from different Schools, they still only recover 1 Mana with an hour of rest, allocating it as they see fit.*
 
-*[To do: Spell Tiers, How to Cast Spells]*
+*(To do: Spell Tiers, How to Cast Spells)*
 
 ---
 ## Schools of Magic
