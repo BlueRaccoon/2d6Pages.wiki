@@ -1,6 +1,6 @@
 # Bastion
 
-Bastions are sturdy, tough-as-nails combatants that excel at protecting themselves and their allies. Whether a knight, bodyguard, bouncer, or just patient old warmaster, a Bulwark lets the fight come to them and refuses to bow when it does.
+Bastions are sturdy, tough-as-nails combatants that excel at protecting themselves and their allies. Whether a knight, bodyguard, bouncer, or just patient old warmaster, a Bastion lets the fight come to them and refuses to bow when it does.
 
 Bastions can focus on [**Enduring**](#Enduring) through fights, [**Reacting**](#Reaction) to enemies, or developing their [**Magic**](#Bastion-Magic)
 
@@ -15,9 +15,9 @@ Bastions can focus on [**Enduring**](#Enduring) through fights, [**Reacting**](#
 - **Guardian** `[Trait]` <br/>
 While Guarding, you and all nearby allies take 1 less damage from all sources. *(Allies can only benefit from one 'Guardian')*
 - **Bulk** `[Trait]` <br/>
-Your tremendous bulk and stable footing renders you a force to be reckoned with. While **Guarding** or **Planted**, you can use **Athletics** and **Endure** interchangeably, and gain **Advantage** on rolls to resist being Pushed or Knocked Down.
+Your tremendous bulk and stable footing renders you a force to be reckoned with. While Guarding or Planted, you can use **Athletics** and **Endure** interchangeably, and gain **Advantage** on rolls to resist being Pushed or Knocked Down.
 - **The Muscle** `[Trait]`<br/>
-Your silent, looming presence can be intimidating. While Guarding, your nearby allies gain Advantage on Presence rolls, and can use your Presence instead of their own.
+Your silent, looming presence can be intimidating. While Guarding, your nearby allies gain Advantage on **Presence** rolls, and can use your Presence instead of their own.
 - **Grit** `[◆Act]` <br/>
 Grit your teeth and right yourself, recovering **3 ✚Health** or **1 ⛊Armor**. If under an effect that requires an ◆Action or ◇Minor to recover from *(such as Stun, Knock Down, or On Fire)*, recover from it.
 - **Unyielding** `[Stunt]` <br/>
@@ -45,6 +45,25 @@ When you would learn a Technique from this discipline, you can instead learn a S
 
 - **[To Do]**(Shield/Armor spell)
 - **[To Do]**(Support spell)
+
+---
+
+### Copy-Paste (Plain-Text)
+
+<details> <summary> <b>Endure Techniques</b> (Plain-Text Markdown, for Copy-Pasting) </summary> <pre> == Enduring ==
+**Guardian** `[Trait]` &lt;br/> While Guarding, you and all nearby allies take 1 less damage from all sources. *(Allies can only benefit from one 'Guardian')*
+**Bulk** `[Trait]` &lt;br/> Your tremendous bulk and stable footing renders you a force to be reckoned with. While Guarding or Planted, you can use **Athletics** and **Endure** interchangeably, and gain **Advantage** on rolls to resist being Pushed or Knocked Down.
+**The Muscle** `[Trait]`&lt;br/> Your silent, looming presence can be intimidating. While Guarding, your nearby allies gain Advantage on **Presence** rolls, and can use your Presence instead of their own.
+**Grit** `[◆Act]` &lt;br/> Grit your teeth and right yourself, recovering **3 ✚Health** or **1 ⛊Armor**. If under an effect that requires an ◆Action or ◇Minor to recover from *(such as Stun, Knock Down, or On Fire)*, recover from it.
+**Unyielding** `[Stunt]` &lt;br/> If you would be Injured, reduce the Damage taken by **♥Heart+Endure+Will**, then recover **♥Heart** ✚Health. If you fail a Will or Endure roll to resist some negative effect, you can re-roll it with Advantage.
+</pre> </details>
+<details> <summary> <b>Reaction Techniques</b> (Plain-Text Markdown, for Copy-Pasting) </summary> <pre>
+**Intercept** `[↻React]` &lt;br/> When a nearby ally is attacked, you can step in to take the attack on their behalf. You may ↻Shield as part of the same reaction. *(This requires Movement)*
+**Deflect** `[↻React]` &lt;br/> This turn, increase your **⤩Defense** by 2. Ranged or Brawl Attacks that roll less than your Defense fail to hit you.
+**Riposte** `[↻React]` &lt;br/> When an attack against you fails, retaliate against that attacker *(Attack them if within range)*
+**Focus** `[◇Minor]` &lt;br/> Gain an additional **↻Reaction** to use this round. If you have an unused Reaction at the end of the round, gain **Advantage** on **Initiative** *(Draw an extra Initiative card and use the highest)*
+**Stable Step** `[◇◇Minor+]` &lt;br/> Carefully Move, ignoring Reactions and Terrain. Does not break Guard, Planted, or similar effects that end with movement.
+</pre></details>
 
 ---
 
