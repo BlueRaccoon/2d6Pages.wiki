@@ -1,4 +1,48 @@
 
+### __**Sizz**__ (T½ Human Sunland Magpie)
+**[ :clubs: 2 | :spades: 2 | :hearts: 1 | :diamonds: 3 ]** •    
+**[ :heart_decoration: 6 | :shield: 1 | :crossed_swords: 11]**
+> `[+3]` __:chair:Anima__   
+> `[+2]` Awareness • Medicine   
+> `[+1]` ??? • ??? • ??? • ????   
+> `[Specialty]` Sewing
+
+***Technique***   
+`[X]` **Bag of Junk** : Keep a bag from which you can pull any common mundane item    
+`[T]` **Close at Hand** : Instant equip from collection; Others pull out items you choose    
+
+***Gear***   
+`+4`| **Needle** | ♠1h Close | `1(♦)` | Keen; Throw    
+`+4`| **Scissors** | ♠1h Close | `3(♠)` | Fragile    
+`+5`| **Medical Kit** - `[◆A]` T2 `♦Med` to heal injury (causes Strain)     
+`T1`| **Evie** - Ragdoll; pretty dress and 2 Knives. `♟️Size 1`; Flammable; Blunt/Crush/Cold immune.
+
+***Magic*** 🪑Anima `+6` (3 Mana)    
+**[`T0•Ani` Puppeteer]** Animate object; fragile; (♟️Size<🪑)    
+`[◇M]` One object you see animates, takes a simple action    
+`[◆A]` One object you touch comes to life for 10min (non-violent) `Enh` lasts hour/day/week/month/year    
+**[`T1•Ani` Marionette]** Object(s) take action to help! (Medium Range)    
+`[◇M]` Object moves to give/remove Cover nearby; Objects create Dif.Terrain / Obstruction    
+`[◆A]` Object performs helpful task for ~1min; Object Attacks nearby enemy using Spell Roll; `Enh` Attack hits an extra nearby target *[BluntObj:`2(1d)+Flurry`; MassiveObj:`4(3)+Stagger`; SharpObj:`3(4)+Bleed`]*    
+**[`T2•Ani` Spark of Life]** Touch object, give part of self, bring to life (♟️Size=🪑+1)     
+`[◆A]` Bring object to life. Give it one of your Skills (your skill is locked; inherits Mana if given magic). Lasts 1 day unless dismissed `Enh` Lasts Week|Month|Year    
+`Enh` Object gains a Specialty in a task of your choice   
+`💟=♟️+🪑+Tier`; `⚔️=Tier-♟️`; `♣♠♥♦=Tier`; Object gains only `◆A◇M` each round;   
+
+
+---
+
+✂️ &#9986;
+
+- [`⚔` &#9876;] [`✚🞧` &#10010;&#128935;] [ 💟 &#128159; ] [ `⛨🛡⛊` &#9960; &#128737; &#9930; ]
+- [&clubs; &spades; &hearts; &diams;] [:clubs: :spades: :hearts: :diamonds:]
+- [ &#9827; &#9831;`♧` ] [ &#9831; &#9828; &#9825; &#9826; `♧ ♤ ♡ ♢` ] 
+- &#9820;&#9821;&#9822;&#9823; || &#9824;&#9825;&#9826;&#9827;&#9828;&#9829;&#9830;&#9831; `♠♡♢♣♤♥♦♧`
+- [◆ &#9670;] [◇ &#9671;] [↻ &#8635;] `-||-` [&#128922;&#128924;&#128923;|🞚🞜🞛]
+
+
+---
+
 | ♣Body | ♠Grace | ♥Heart | ♦Mind | ⚜ | ✚Health | ⛊Armor | ⤩Defense |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | 3 | 2 | 2 | 1 | ❅ | 8 | 1 | 9 |
