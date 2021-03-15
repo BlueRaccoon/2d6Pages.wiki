@@ -1,7 +1,40 @@
 Welcome to the 2d6 wiki!
 
 
-## Schools of Magic
+# Skills
+Skills are individual fields of skill and expertise that characters have developed. (…)
+
+There are a total of 20 Skills, roughly sorted into 4 categories
+
+
+|                Conflict Skills                |                  Guile Skills                  |                     Social Skills                     |                       Technical Skills                       |
+| :-------------------------------------------: | :--------------------------------------------: | :---------------------------------------------------: | :----------------------------------------------------------: |
+|                    **Aim**                    |                 **Awareness**                  |                       **Charm**                       |                          **Arcane**                          |
+|        Accuracy; shoot, judge distance        |   Perception; notice details, react quickly    |           Appeal; gain trust, seem harmless           |     Magic; grasp inner workings, understand enchantments     |
+|                 **Athletics**                 |                 **Discretion**                 |                      **Empathy**                      |                         **Finance**                          |
+|     Fitness; sprint, leap, climb, wrestle     |            Subtlety; blend in, hide            |  Understanding; intuit the emotions, needs of others  |           Commerce, shopping, bargains, logistics            |
+|                  **Endure**                   |                 **Ingenuity**                  |                     **Presence**                      |                         **Medicine**                         |
+|      Fortitude; endure pain, bear weight      |      Craftsmanship; improvise, fix invent      |       Authority; intimidate, command attention        |       Heal; understand biology, biochemistry, medicine       |
+|                   **Fight**                   |                 **Networking**                 |                    **Manipulate**                     |                        **Knowledge**                         |
+|   Combat Skill; use weapons, show training    | Make contacts, navigate social/power structure | Exploit; scheme, help others come to your conclusions |       Research, Remember, Know details about the world       |
+|                   **Will**                    |                  **Survival**                  |                     **Theatrics**                     |                         **Security**                         |
+| Resolve; show courage, draw on inner strength |       Navigate, understand environments        |       Bombast; attract attention, be memorable        | Understand, employ, bypass traps, surveillance, locks, safeguards, etc |
+
+
+---
+
+# Disciplines
+
+New characters start with one Discipline, from which they learn Techniques to help them along their way. Experienced characters will eventually gain access to two more disciplines, and can find mentors to train them in other techniques and disciplines as they travel and explore the world.
+
+- [**Bastion**](Discipline-Bastion) : A sturdy defender that lets the battle come to them, ready to shrug off blows, defend allies, and punish attackers
+- [**Grifter**](Discipline-Grifter) : A smooth talker with a silver tongue, ready to charm, bluff, threaten, and misdirect as the situation demands.
+- [**Magpie**](Discipline-Magpie) : A compulsive collector with Mary Poppins' bag, Hagrid's coat, Batman's utility belt, and a penchant for improbable packing techniques
+- [**Scrapper**](Discipline-Scrapper) : A rough-and-tumble brawler, well versed in street brawls, who uses everything (and everyone) as weapons.
+
+---
+
+# Schools of Magic
 
 |   Force   |     World     |    Soul     |
 | :-------: | :-----------: | :---------: |
@@ -19,10 +52,6 @@ Welcome to the 2d6 wiki!
 ☄BAL ⇆DIS ⚝ENC ⛓SOL ⚖TRN ΩVOI
 ⚉ANI ❂BEN ♜CHN 🜛ILL ⛯SCR ☯︎SPR
 ```
-
-[`☁AIR` :cloud:Air](Magic-Air) • [`◭ERT` :mountain:Earth](Magic-Earth) • [`🜂FIR` :fire:Fire](Magic-Fire) • [`❆ICE` :snowflake:Ice](Magic-Ice) • [`🗲LIT` :zap:Lightning](Magic-Lightning) • [`☂WAT` :droplet:Water](Magic-Water)   
-[`☄BAL` :comet:Ballistic](Magic-Ballistic) • [`⇆DIS` :cyclone:Distortion](Magic-Distort) • [`⚝ENC` :sparkles:Enchant](Magic-Enchant) • [`⛓SOL` :chains:Solidics](Magic-Solidics) • [`⚖TRN` :balance_scale:Transmutation](Magic-Transmute) • [`ΩVOI` :candle:Void](Magic-Void)     
-[`⚉ANI` :chair:Anima](Magic-Anima) • [`❂BEN` :high_brightness:Benediction](Magic-Benedict) • [`♜CHN` :fist_oncoming:Channel](Magic-Channel) • [`🜛ILL` :crescent_moon:Illusion](Magic-Illusion) • [`⛯SCR` :nazar_amulet:Scry](Magic-Scry) • [`☯︎SPR` :yin_yang:Spirit](Magic-Spirit)
 -->
 
 [`☁AIR`](Magic-Air) [`◭ERT`](Magic-Earth) [`🜂FIR`](Magic-Fire) [`❆ICE`](Magic-Ice) [`🗲LIT`](Magic-Lightning) [`☂WAT`](Magic-Water)   
@@ -31,10 +60,4 @@ Welcome to the 2d6 wiki!
 
 ---
 
-## Disciplines
-New characters start with one Discipline, from which they learn Techniques to help them along their way. Experienced characters will eventually gain access to two more disciplines, and can find mentors to train them in other techniques and disciplines as they travel and explore the world.
 
-- [**Bastion**](Discipline-Bastion) : A sturdy defender that lets the battle come to them, ready to shrug off blows, defend allies, and punish attackers
-- [**Grifter**](Discipline-Grifter) : A smooth talker with a silver tongue, ready to charm, bluff, threaten, and misdirect as the situation demands.
-- [**Magpie**](Discipline-Magpie) : A compulsive collector with Mary Poppins' bag, Hagrid's coat, Batman's utility belt, and a penchant for improbable packing techniques
-- [**Scrapper**](Discipline-Scrapper) : A rough-and-tumble brawler, well versed in street brawls, who uses everything (and everyone) as weapons.
