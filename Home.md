@@ -12,18 +12,6 @@ Welcome to the 2d6 wiki!
 | Lightning | Transmutation |    Scry     |
 |   Water   |     Void      |   Spirit    |
 
-<details> <summary> <b> Magic Schools </b> </summary> </details>
-
-<table>
-<tr align=center>
-<th><a href="Magic-Air"> ☁️Air </a></th>
-<th><a href="Magic-Ballistic"> ☄️Ballistic </a></th>
-<th><a href="Magic-Anima"> 🪑Anima </a></th>
-</tr><tr>
-<td> <em>Control the wind. Push and pull allies and enemies, deflect and redirect projectiles, and even learn to fly.</em> </td>
-</tr>
-</table>
-
 
 <!--
 ```
