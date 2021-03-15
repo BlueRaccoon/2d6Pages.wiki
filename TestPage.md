@@ -1,3 +1,44 @@
+
+__**== == Lyra's Goblins == ==**__   
+*Small Inhuman Goblin*   
+**[ :clubs: 2 | :spades: 3 | :hearts: 2 | :diamonds: 1 ]**   
+**[ :heart_decoration: 6 | :shield: 1 | :crossed_swords: 12 | ♟️ 2 ]**   
+**[+3]** Fight;   
+**[+2]** Discretion; Awareness;   
+**[+1]** Aim; Survival; Endure;   
+
+__**Gear**__    
+- `[+6]` **Shortsword** • Mixed • `3(3)`
+- `[+6]` **Hatchet** • Mixed • `3(2)` • Thrown   
+*Thrown: Can be thrown as a Short Ranged attack using Aim (`+4`)*
+- `[+4]` **Sling** • Short • `2(2)` • Stagger    
+*Stagger: On damage, targets of similar size with less or equal ♣Body are Staggered, losing one ◇Minor  next turn*
+- `[Light]` **Cheap Wood Shield** • `↻Shield(2)`
+- `[Light]` **Rugged Garb** • 🛡️1
+
+__**Techniques**__
+
+- `[T]` **Extrasense** *(Smell, Darkvision)*   
+◇Search large areas at once; See up to Medium Range in darkness   
+- `[T]` **Clamber**   
+Clamber wildly with great speeds. Climb most natural rough surfaces, ignore most Difficult Terrain, and move through areas as though they had one less [Hazard](Hazards)   
+- `[↻R]` **Intercept** *(Trained by Korbal)*   
+Take an attack on behalf of a nearby ally. May also ↻Shield.    
+- `[◇M]` **Nimble**   
+Move Twice, or attempt to Escape from grab/restraint   
+- `[◆A]` **Suprise!**   
+While Hidden, make an Ambush where your attack is Keen *(Crit on 5/6)*    
+*Ambush: `♠Discretion vs ♠Awareness`; if successful, treat roll as a Melee Attack with 1 free Crit*
+- `[??]` **Squad**   
+When multiple goblins work as a unified squad, each 'Injury' knocks out 1 member. **Grab,Push** effects knock individual members. Effects which knock down individual members have no real effect (they help each other up when more than half are standing)
+  - The squad is Vulnerable to **Blast** and **Sweep** effects
+  - **3 Members** Squad counts as 1 ♟️Size larger, and all attacks **Flurry** *(Attack twice by rolling 3 dice- first using the highest 2, then the lowest)*
+  - **6 Members** Attacks deal 1 extra Damage, and the squad can make 1 extra ↻Reaction
+  - Squads of 6 or more are clunky, and have **Disadvantage** on **Discretion** rolls
+  - **9+ Members** Squad gains +1🛡️ and +1💟, plus an extra +1💟 for every 3 extra members above 9.
+
+---
+
 ### Casser
 __**== == Casser == ==**__   
 *Artificial Mini Animated Wyvern*    
