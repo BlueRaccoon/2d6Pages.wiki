@@ -11,36 +11,45 @@
 - [[Actions (◆◇↻)|Basic-Actions]]
 
 ### [Magic](Magic)
-
-- [☁Air](magic-air)
-- [[◭Earth|magic-earth]]
-- [🜂Fire](magic-fire)
-- [🗲Lightning](magic-lightning)
-- [ΩVoid](magic-void)
-- [[⚉Anima|magic-anima]]
-- [[❂Benediction|magic-benediction]]
-- [🜛Illusion](magic-illusion#Basic-Spells)
-- [[⛯Scry|Magic-Scry]]
+  
+- [☁️ Air](Magic-Air)
+- [⛰️ Earth](Magic-Earth)
+- [🔥 Fire](Magic-Fire)
+- [⚡ Lightning](Magic-Lightning)
+- [🕯️ Void](Magic-Void)
+- [🪑 Anima](Magic-Anima)
+- [🌤️ Benediction](Magic-Benediction)
+- [🌙 Illusion](Magic-Illusion#Basic-Spells)
+- [🧿 Scry](Magic-Scry)
 
 - - -
 
-[`☁AIR`](magic-air)
-[`◭ERT`](magic-earth)
-[`🜂FIR`](magic-fire)
-[`❆ICE`](magic-ice)
-[`🗲LIT`](magic-lightning)
-[`☂WAT`](magic-water)    
+[`☁AIR`](Magic-Air)
+[`◭ERT`](Magic-Earth)
+[`🜂FIR`](Magic-Fire)
+[`❆ICE`](Magic-Ice)
+[`🗲LIT`](Magic-Lightning)
+[`☂WAT`](Magic-Water)
+<br/>
+[`☄BAL`](Magic-Ballistic)
+[`⇆DIS`](Magic-Distortion)
+[`⚝ENC`](Magic-Enchant)
+[`⛓SOL`](Magic-Solidics)
+[`⚖TRN`](Magic-Transmutation)
+[`ΩVOI`](Magic-Void)
+<br/>
+[`⚉ANI`](Magic-anima)
+[`❂BEN`](Magic-benediction)
+[`♜CHN`](Magic-channel)
+[`🜛ILL`](Magic-illusion)
+[`⛯SCR`](Magic-scry)
+[`☯︎SPR`](Magic-spirit)
 
-[`☄BAL`](magic-ballistic)
-[`⇆DIS`](magic-distortion)
-[`⚝ENC`](magic-enchant)
-[`⛓SOL`](magic-solidics)
-[`⚖TRN`](magic-transmutation)
-[`ΩVOI`](magic-void)    
+---
 
-[`⚉ANI`](magic-anima)
-[`❂BEN`](magic-benediction)
-[`♜CHN`](magic-channeling)
-[`🜛ILL`](magic-illusion)
-[`⛯SCR`](magic-scry)
-[`☯︎SPR`](magic-spirit)
+### Disciplines
+*(for v6.0)*
+- [**Bastion**](Discipline-Bastion)
+- [**Grifter**](Discipline-Grifter)
+- [**Magpie**](Discipline-Magpie)
+- [**Scrapper**](Discipline-Scrapper)
