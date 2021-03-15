@@ -41,23 +41,12 @@ Welcome to the 2d6 wiki!
 [`☄BAL`](Magic-Ballistic) [`⇆DIS`](Magic-Distort) [`⚝ENC`](Magic-Enchant) [`⛓SOL`](Magic-Solidic) [`⚖TRN`](Magic-Transmute) [`ΩVOI`](Magic-Void)     
 [`⚉ANI`](Magic-Anima) [`❂BEN`](Magic-Benedict) [`♜CHN`](Magic-Channel) [`🜛ILL`](Magic-Illusion) [`⛯SCR`](Magic-Scry) [`☯︎SPR`](Magic-Spirit)
 
-<!--
----
-
-| Forces | The World | The Soul |
-| :-: | :-: | :-: |
-| :cloud:**Air** | | |
-| Control the wind. Push and pull your allies and enemies, deflect and redirect projectiles, and even learn to fly. | |
-
-<table>
-</table>
--->
-
 ---
 
 ## Disciplines
 New characters start with one Discipline, from which they learn Techniques to help them along their way. Experienced characters will eventually gain access to two more disciplines, and can find mentors to train them in other techniques and disciplines as they travel and explore the world.
 
+- [**Bastion**](Discipline-Bastion) : A sturdy defender that lets the battle come to them, ready to shrug off blows, defend allies, and punish attackers
 - [**Grifter**](Discipline-Grifter) : A smooth talker with a silver tongue, ready to charm, bluff, threaten, and misdirect as the situation demands.
 - [**Magpie**](Discipline-Magpie) : A compulsive collector with Mary Poppins' bag, Hagrid's coat, Batman's utility belt, and a penchant for improbable packing techniques
 - [**Scrapper**](Discipline-Scrapper) : A rough-and-tumble brawler, well versed in street brawls, who uses everything (and everyone) as weapons.
