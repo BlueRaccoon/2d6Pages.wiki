@@ -1,5 +1,26 @@
+### Casser
+__**== == Casser == ==**__   
+*Artificial Mini Animated Wyvern*    
+**[ :clubs: 2 | :spades: 3 | :hearts: 1 | :diamonds: 2 ]**   
+**[ :heart_decoration: 4 | :shield: 2 | :crossed_swords: 11 | ♟️ 1 ]**   
+> `[+3]` ???  
+> `[+2]` ???  
+> `[+1]` ???  
+> `[Specialty]` ???
 
-### __**Sizz**__ (T½ Human Sunland Magpie)
+__**Gear / Features**__    
+*`T1` Anima-Brass Chassis (Void Chitin accents); `T2` Anima Core; Room for ~2 Tiers worth of upgrades*    
+**[Brass Chassis]** : 🛡️2 | **Resist** Slash/Rend 2 | **Weak** Fire/Blunt 2   
+`+X`| **Claws** | Close | `2(♠)` | Unarmed   
+`+X`| **Fangs** | Close | `1(♠)` | vsGrab: Keen   
+`+X`| **Stinger** | Mixed | `2(♠)` | ---   
+
+__**Techniques / Abilities**__   
+`[T]` **Glide** : Capable of gliding. When moving from a high place (or when given help), you can Fly (ignoring Terrain and Hazards) to a lower place. You can `↻React` to negate Fall Damage or resist Collision Damage
+
+---
+
+### __**Sizzle**__ (T½ Human Sunland Magpie)
 **[ :clubs: 2 | :spades: 2 | :hearts: 1 | :diamonds: 3 ]** •    
 **[ :heart_decoration: 6 | :shield: 1 | :crossed_swords: 11]**
 > `[+3]` __:chair:Anima__   
