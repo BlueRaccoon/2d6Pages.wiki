@@ -116,7 +116,7 @@
 
 **[Mirage](Magic-Illusion#[T1]-Mirage)** — T1 🜛Illusion (Basic Spell)
 
-- [◆f] Create a real-seeming illusion involving up to `Tier-1` senses in a space you can see.
+- [◆f] Create a real-seeming illusion involving up to `Tier+1` senses in a space you can see.
 - As long as you can see the illusion, you can have it react appropriately to the environment (moving around obstacles, reacting to events, etc).
 - You can have the illusion move, change, and take action as you see fit (though having it act impossibly may lead to others rolling `♦Awareness` to spot it). During *Conflict*, having the illusion act takes a ◇Minor Action.
 - A Mirage has trouble disguising or altering existing characters or objects; attempts to do so may result in features being misaligned or otherwise subtly wrong.
