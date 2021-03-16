@@ -1,24 +1,50 @@
+> ~~Barrett~~ • Jarrett • Garrett • Marrett • ~~Ferrett~~ • Amanda • Miranda • Chloe • Zoey • Steve • Stephen • Bob    
+> 🙏[**Gorbik the Prophet**](#Gorbik-the-Prophet) • 💪[**Ferrett the Chosen**](#Ferret-the-Chosen)
 
-__**== == Lyra's Goblins == ==**__   
+## Gorbik the Prophet
+*Small Inhuman Goblin*   
+**[ :clubs: 1 | :spades: 2 | :hearts: 3 | :diamonds: 2 ]**   
+**[ :heart_decoration: 6 | :shield: 1 | :crossed_swords: 10 | ♟️ 2 ]**  Mana: 🌤️3    
+**[+3]** 🌤️Benediction   
+**[+2]** Discretion • ???   
+**[+1]** Fight • Aim • ???   
+
+- `[+6]` **Shortsword** • Mixed • `3(3)`
+- `[Light]` **Voidshell Shield** • `↻Shield(2)+Cover`; Blocks Mental Damage
+- `[Light]` **Prophet's Raiment** • 🛡️1; *Mark of the Prophet of Fluffy*
+- `[T]` **Extrasense** *(Smell & Darkvision)*   
+◇Search large areas at once; See up to Medium Range in darkness   
+- `[↻R]` **Intercept** *(Trained by Korbal)*   
+Take an attack on behalf of a nearby ally. May also ↻Shield.   
+- `[◇M]` **Nimble**   
+Move Twice, or attempt to Escape from grab/restraint   
+- **[`T0 Ben` Endorse]** *Give your blessing upon an ally; heal and grant Fortune*
+<br>`[◆A]` One ally recovers 💟Health equal to 🌤️Skill, and gains Fortune on a task that you endorse (within the next few minutes). *(Fortune: Re-roll a 1; lost after use)*
+<br> `[S]`Once per day, you can perform a small ceremony over a shared meal or gathering. All participants take away a Token of Fortune, which can be used to gain Fortune once that day.
+- **[`T1 Ben` Bestow]** *Grant a skill, technique, or magic effect to a target*
+
+---
+
+## Lyra's Goblins
 *Small Inhuman Goblin*   
 **[ :clubs: 2 | :spades: 3 | :hearts: 2 | :diamonds: 1 ]**   
 **[ :heart_decoration: 6 | :shield: 1 | :crossed_swords: 12 | ♟️ 2 ]**   
-**[+3]** Fight;   
-**[+2]** Discretion; Awareness;   
-**[+1]** Aim; Survival; Endure;   
+**[+3]** Fight   
+**[+2]** Discretion • Awareness   
+**[+1]** Aim • Survival • Endure   
 
-__**Gear**__    
+### Gear
 - `[+6]` **Shortsword** • Mixed • `3(3)`
-- `[+6]` **Hatchet** • Mixed • `3(2)` • Thrown   
-*Thrown: Can be thrown as a Short Ranged attack using Aim (`+4`)*
-- `[+4]` **Sling** • Short • `2(2)` • Stagger    
-*Stagger: On damage, targets of similar size with less or equal ♣Body are Staggered, losing one ◇Minor  next turn*
+- `[+6]` **Hatchet** • Mixed • `3(2)` • Thrown
+<br> *Thrown: Can be thrown as a Short Ranged attack using Aim (`+4`)*
+- `[+4]` **Sling** • Short • `2(2)` • Stagger
+<br> *Stagger: On damage, targets of similar size with less or equal ♣Body are Staggered, losing one ◇Minor  next turn*
 - `[Light]` **Cheap Wood Shield** • `↻Shield(2)`
 - `[Light]` **Rugged Garb** • 🛡️1
 
-__**Techniques**__
+### Techniques
 
-- `[T]` **Extrasense** *(Smell, Darkvision)*   
+- `[T]` **Extrasense** *(Smell & Darkvision)*   
 ◇Search large areas at once; See up to Medium Range in darkness   
 - `[T]` **Clamber**   
 Clamber wildly with great speeds. Climb most natural rough surfaces, ignore most Difficult Terrain, and move through areas as though they had one less [Hazard](Hazards)   
