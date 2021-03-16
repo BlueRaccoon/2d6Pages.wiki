@@ -6,9 +6,10 @@
 ---
 
 ### Rules & Reference
+- [Actions (◆◇↻)](Basic-Actions)
 - [Injury & Medicine](injury)
 - [Hazards](Hazards)
-- [[Actions (◆◇↻)|Basic-Actions]]
+- [Reference: Weapons](Weapons)
 
 ### [Magic](Magic)
   
