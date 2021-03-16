@@ -1,8 +1,8 @@
 # Weapons Reference
 
-[Blades](#Blades) • [Axes](#Axes) • [Clubs/Hammers](#Blunt) • [Polearms](#Polearms) • [Unarmed](#Unarmed) • [Ranged](#Ranged) • [Grand Arms](#Massive-Weapons) • [Special/Exotic](#Specialty-&-Exotic-Weapons)
+🗡️[Blades](#Blades) • 🪓[Axes](#Axes) • 🔨[Clubs/Hammers](#Blunt) • &#9882;[Polearms](#Polearms) • 🤜[Unarmed](#Unarmed-Weapons) • 🏹[Ranged](#Ranged-Weapons) • 💯[Grand Arms](#Massive-Weapons) • ✂️[Special/Exotic](#Specialty--Exotic-Weapons)
 
-[Glossary](#Glossary-of-Features)
+📖[Glossary](#Glossary-of-Features)
 
 ### Blades
 
@@ -82,26 +82,26 @@ Cannon      | ♣.2h Extrm | 2d(3)| Massive; Siege/Reload++
 ### Specialty & Exotic Weapons
 
 ```
-Blood Knife	| -♠1h Close | 3(♠) | Bleed
-Needle		| -♠1h Close | 1(♦) | Keen  	; Throw
-Parry Dagger| -♠1h Close | 3(♠) | Pierce	; Defense+
-StudGauntlet| ♣-1h Close | 2(3) | Unarmed	; Shield(2)
+Blood Knife | .♠1h Close | 3(♠) | Bleed
+Needle      | .♠1h Close | 1(♦) | Keen  	; Throw
+Parry Dagger| .♠1h Close | 3(♠) | Pierce	; Defense+
+StudGauntlet| ♣.1h Close | 2(3) | Unarmed	; Shield(2)
 
-Sabaton     | -♠0h Mixed | 2(♣) | Unarmed	; Planted
-Nunchaku    | -♠1h Mixed | d6(♣)| OnCrit:Flurry
-Warfan		| -♠1h Mixed | 2(3) | Throw 	;Shield(2)
+Sabaton     | .♠0h Mixed | 2(♣) | Unarmed	; Planted
+Nunchaku    | .♠1h Mixed | d6(♣)| OnCrit:Flurry
+Warfan      | .♠1h Mixed | 2(3) | Throw 	;Shield(2)
 
-Hooksword	| ♣♠1h Melee | 3(♠) | Control+
-War Torch	| ♣-1h Melee | 4(2) | OnCrit:Ignite
-Blast Hammer| ♣-2h Melee | 5(d6)| Planted	; Reload
-War Shovel	| ♣-2h Melee | 4(4) | Stagger	; vsDown:Keen
-SteelParasol| -♠2h Melee | 3(♠) | +Cover	; Shield(3)
-Sin Scissors| -♠2h Melee | ♠(5) | Keen		; Control+
-Reaper		| -♠2h Melee | ♠(5) | Keen		; Sweep
+Hooksword   | ♣♠1h Melee | 3(♠) | Control+
+War Torch   | ♣.1h Melee | 4(2) | OnCrit:Ignite
+Blast Hammer| ♣.2h Melee | 5(d6)| Planted	; Reload
+War Shovel  | ♣.2h Melee | 4(4) | Stagger	; vsDown:Keen
+SteelParasol| .♠2h Melee | 3(♠) | +Cover	; Shield(3)
+Sin Scissors| .♠2h Melee | ♠(5) | Keen		; Control+
+Reaper      | .♠2h Melee | ♠(5) | Keen		; Sweep
 
-Whip		| -♠1h Reach | 1(♠) | Keen	 	; Control+
-Chain		| ♣♠2h Reach | 3(3) | Planted	; Stagger
-MeteorHammer| ♣-2h Reach | ♣(d6)| Stagger	; Thrown (Returns)
+Whip        | .♠1h Reach | 1(♠) | Keen	 	; Control+
+Chain       | ♣♠2h Reach | 3(3) | Planted	; Stagger
+MeteorHammer| ♣.2h Reach | ♣(d6)| Stagger	; Thrown (Returns)
 ```
 
 ---
