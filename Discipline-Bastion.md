@@ -21,7 +21,7 @@ Your silent, looming presence can be intimidating. While Guarding, your nearby a
 - **Grit** `[◆Act]` <br/>
 Grit your teeth and right yourself, recovering **3 ✚Health** or **1 ⛊Armor**. If under an effect that requires an ◆Action or ◇Minor to recover from *(such as Stun, Knock Down, or On Fire)*, recover from it.
 - **Unyielding** `[Stunt]` <br/>
-If you would be Injured, reduce the Damage taken by **♥Heart+Endure+Will**; if this prevents the injury, **♥Heart** ✚Health. If you fail a Will or Endure roll to resist some negative effect, you can re-roll it with Advantage.
+If you would be Injured, reduce the Damage taken by **♥Heart+Endure+Will**; if this prevents the injury, recover **♥Heart** ✚Health. If you fail a Will or Endure roll to resist some negative effect, you can re-roll it with Advantage.
 
 > **Developer's Note**: Guardian is under review. If it proves too effective (or has too many unexpected synergies that break other gameplay), other qualifiers might be added, or it may be replaced with:
 > - **Guardian** `[Trait]` <br/> Your presence rallies and brings comfort to allies. When you Guard, you and all nearby allies recover **1 ✚Health**
@@ -55,7 +55,7 @@ When you would learn a Technique from this discipline, you can instead learn a S
 **Bulk** `[Trait]` &lt;br/> Your tremendous bulk and stable footing renders you a force to be reckoned with. While Guarding or Planted, you can use **Athletics** and **Endure** interchangeably, and gain **Advantage** on rolls to resist being Pushed or Knocked Down.
 **The Muscle** `[Trait]`&lt;br/> Your silent, looming presence can be intimidating. While Guarding, your nearby allies gain Advantage on **Presence** rolls, and can use your Presence instead of their own.
 **Grit** `[◆Act]` &lt;br/> Grit your teeth and right yourself, recovering **3 ✚Health** or **1 ⛊Armor**. If under an effect that requires an ◆Action or ◇Minor to recover from *(such as Stun, Knock Down, or On Fire)*, recover from it.
-**Unyielding** `[Stunt]` &lt;br/> If you would be Injured, reduce the Damage taken by **♥Heart+Endure+Will**, then recover **♥Heart** ✚Health. If you fail a Will or Endure roll to resist some negative effect, you can re-roll it with Advantage.
+**Unyielding** `[Stunt]` &lt;br/> If you would be Injured, reduce the Damage taken by **♥Heart+Endure+Will**; if this prevents the injury, recover **♥Heart** ✚Health. If you fail a Will or Endure roll to resist some negative effect, you can re-roll it with Advantage.
 </pre> </details>
 <details> <summary> <b>Reaction Techniques</b> (Plain-Text Markdown, for Copy-Pasting) </summary> <pre>
 **Intercept** `[↻React]` &lt;br/> When a nearby ally is attacked, you can step in to take the attack on their behalf. You may ↻Shield as part of the same reaction. *(This requires Movement)*
