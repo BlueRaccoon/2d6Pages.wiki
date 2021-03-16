@@ -1,4 +1,4 @@
-# Weapons
+# Weapons Reference
 
 [Blades](#Blades) • [Axes](#Axes) • [Clubs/Hammers](#Blunt) • [Polearms](#Polearms) • [Unarmed](#Unarmed) • [Ranged](#Ranged) • [Grand Arms](#Massive-Weapons) • [Special/Exotic](#Specialty-&-Exotic-Weapons)
 
