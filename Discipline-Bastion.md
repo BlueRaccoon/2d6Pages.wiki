@@ -21,7 +21,7 @@ Your silent, looming presence can be intimidating. While Guarding, your nearby a
 - **Grit** `[◆Act]` <br/>
 Grit your teeth and right yourself, recovering **3 ✚Health** or **1 ⛊Armor**. If under an effect that requires an ◆Action or ◇Minor to recover from *(such as Stun, Knock Down, or On Fire)*, recover from it.
 - **Unyielding** `[Stunt]` <br/>
-If you would be Injured, reduce the Damage taken by **♥Heart+Endure+Will**, then recover **♥Heart** ✚Health. If you fail a Will or Endure roll to resist some negative effect, you can re-roll it with Advantage.
+If you would be Injured, reduce the Damage taken by **♥Heart+Endure+Will**; if this prevents the injury, **♥Heart** ✚Health. If you fail a Will or Endure roll to resist some negative effect, you can re-roll it with Advantage.
 
 > **Developer's Note**: Guardian is under review. If it proves too effective (or has too many unexpected synergies that break other gameplay), other qualifiers might be added, or it may be replaced with:
 > - **Guardian** `[Trait]` <br/> Your presence rallies and brings comfort to allies. When you Guard, you and all nearby allies recover **1 ✚Health**
