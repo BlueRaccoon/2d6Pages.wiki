@@ -19,8 +19,8 @@
 
 |          |             **Skills (1/3/4/5)**              |
 | :------: | :-------------------------------------------: |
-| ***+4*** |                 **🜛Illusion** • ????                 |
-| ***+3*** |       Empathy • Manipulate • Awareness       |
+| ***+4*** |                 **🜛Illusion** • Manipulate                 |
+| ***+3*** |       Empathy • ???? • Awareness       |
 | ***+2*** | **⇆Distortion** • Finance • Presence • Charm  |
 | ***+1*** | **◭Earth** • Network • Discretion • Arcane • ??? |
 
