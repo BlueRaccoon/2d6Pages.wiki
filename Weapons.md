@@ -6,7 +6,7 @@
 • 🔱[Polearms](#Polearms)
 • 🤜[Unarmed](#Unarmed-Weapons)
 • 🏹[Ranged](#Ranged-Weapons)
-• 💯[Grand Arms](#Massive-Weapons)
+• 💯[GrandArms](#Massive-Weapons)
 • ✂️[Special/Exotic](#Specialty--Exotic-Weapons)
 
 🧥[Armor](#Armor) • 
