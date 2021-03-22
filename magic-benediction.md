@@ -1,7 +1,7 @@
 # Benediction Magic
 
-### Endorse
-- **Endorse** — T0 ❂Benediction (Basic Spell)
+### Favor
+- **Favor** — T0 ❂Benediction (Basic Spell)
   - [◆] Announce your approval and support of one target you can see. The target recovers ✚Health equal to your `❂Benediction`, and gains *Fortune* on one roll over the next minute involving the endorsed task.
   - If a small ceremony, presentation, or other act of symbolic significance is held during a shared meal or similar gathering, the caster can grant *Fortune* to any number of people involved, lasting the entire day
   - >  **Fortune** : Re-roll a '1' on a die you roll. Fortune is lost after use.
