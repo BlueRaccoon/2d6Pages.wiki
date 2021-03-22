@@ -32,9 +32,9 @@ Battle Axe  | ♣.1h Melee | 5(1) | Versatile; Bleed
 ```
 Hammer      | ♣.1h Mixed | 2(♣) | Throw	   ; Stagger
 Fight Stick | ♣♠1h Melee | 2(1d)| Athlete  ; OnCrit:Flurry
-Cudgel	    | ♣.1h Melee | 2(♣) | Athlete  ; Stagger
-Mace        | ♣.1h Melee | ♣(♣) | Pierce   ; Stagger
-WarHammer   | ♣.2h Melee | 5(2) | Pierce   ; OnCrit:Break
+Cudgel	    | ♣.1h Melee | 4(♣) | Athlete  ; Slow
+Mace        | ♣.1h Melee | 4(♣) | Stagger  ; Slow
+War Hammer  | ♣.2h Melee | 5(2) | Pierce   ; OnCrit:Break
 Sledge      | ♣.2h Melee | 6(2) | Unwldy   ; Siege
 ```
 
