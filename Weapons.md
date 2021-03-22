@@ -1,6 +1,17 @@
 # Weapons Reference
 
-🗡️[Blades](#Blades) • 🪓[Axes](#Axes) • 🔨[Clubs/Hammers](#Blunt) • &#9882;[Polearms](#Polearms) • 🤜[Unarmed](#Unarmed-Weapons) • 🏹[Ranged](#Ranged-Weapons) • 💯[Grand Arms](#Massive-Weapons) • ✂️[Special/Exotic](#Specialty--Exotic-Weapons)
+🗡️[Blades](#Blades)
+• 🪓[Axes](#Axes)
+• 🔨[Clubs/Hammers](#Blunt)
+• 🔱[Polearms](#Polearms)
+• 🤜[Unarmed](#Unarmed-Weapons)
+• 🏹[Ranged](#Ranged-Weapons)
+• 💯[Grand Arms](#Massive-Weapons)
+• ✂️[Special/Exotic](#Specialty--Exotic-Weapons)
+
+🧥[Armor](#Armor) • 
+🛡️[Shields](#Shields) •
+💼Accessories
 
 📖[Glossary](#Glossary-of-Features)
 
@@ -104,6 +115,68 @@ Reaper      | .♠2h Melee | ♠(5) | Keen		; Sweep
 Whip        | .♠1h Reach | 1(♠) | Keen	 	; Control+
 Chain       | ♣♠2h Reach | 3(3) | Planted	; Stagger
 MeteorHammer| ♣.2h Reach | ♣(d6)| Stagger	; Thrown (Returns)
+```
+
+---
+
+### Armor
+```yaml
+## Light Armor
+Enchanted Garb| Light  | 🛡️ 0  | Mana+2
+Traveling Garb| Light  | 🛡️ 1  | 
+SpecialistGarb| Light  | 🛡️ 1  | Expert
+Leathers      | Light  | 🛡️ 2  |
+
+## Medium Armor (Requires Endure 2)
+Brigandine    | Medium | 🛡️ 2R |
+Heavy Chain   | Medium | 🛡️ 3R | Noisy
+Scaled Armor  | Medium | 🛡️ 4R | Slow
+
+## Heavy Armor (Requires Endure 4)
+Scrap Mail    | Heavy  | 🛡️ 5  | Noisy ; Slow
+Cuirass       | Heavy  | 🛡️ 2B |
+Heavy Plate   | Heavy  | 🛡️ 3B | Slow
+Titan Plate   | Heavy  | 🛡️ 4B | Massive; Slow; Armor+
+
+## Terms
+Armor+ : Each point of Armor blocks 4 Damage instead of 3
+Expert : The gear is specially made for a specific purpose or vocation. When spending 10+ minutes on such a task, roll with Advantage
+Mana+  : Grants an extra pool of Mana which can be used for any school
+Massive: The armor counts as a 'Massive' item (characters can only hold 1). You count as 1 size larger
+Noisy  : The armor attracts undue attention. The wearer can't easily Hide and has DISADV to Discretion
+Slow   : The armor is hefty and somewhat restrictive. The wearer can only ◇Move across one area area each turn, and has DISADV on Pursuit
+
+## General Terms
+Light : Anyone can wear Light Armor without difficulty
+Medium: Wearing Medium Armor (and using Medium Shields) effectively requires +2 Endure
+Heavy : Wearing Heavy Armor (and Heavy Shields) requires +4 Endure
+[R] Reinforced : The armor is Reinforced for extensive use, and recovers to full any time you are Injured
+[B] Braced : The armor never leaves you fully vulnerable. Each time you lose Health, you can recover one point of Armor. Braced armor is also Reinforced.
+```
+
+### Shields
+``` yaml
+## Light Shields
+Buckler       | Light  | ↻Shield(2) | Parry (⚔️+2)
+Small Shield  | Light  | ↻Shield(3) | 
+
+## Medium Shields (Requires Endure 2)
+Spike Shield  | Medium | ↻Shield(3) | Spikes(2dmg)
+Round Shield  | Medium | ↻Shield(3) | Cover
+Knight Shield | Medium | ↻Shield(4) | 
+
+## Heavy Shields
+Pavise        | Heavy  | ↻Shield(4) | Stand
+Iron Tower    | Heavy  | ↻Shield(4) | Armor+
+Titan Shield  | Heavy  | ↻Shield(5) | Massive
+
+## Terms
+Armor+ : Each point of Armor blocks 4 Damage instead of 3
+Cover  : The user Takes Cover (behind the shield) when it is used
+Massive: Counts as a Massive Item (you can only hold 1). ADV vs Push, Knockdown.
+Parry  : Defense is increased by 2 for the turn it is used
+Stand  : The user can use a ◇Minor to stand the shield up and take cover behind it, freeing both hands.
+Spikes : Attackers in Close Quarters (or using unarmed weapons) take 2 Damage when used
 ```
 
 ---
