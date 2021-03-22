@@ -10,9 +10,9 @@
 Dagger      | .♠1h Close | 3(♠) | Thrown   ; Quick
 Short Sword | ♣♠1h Mixed | 3(3) |          ;
 Straight Swd| ♣♠1h Melee | 4(3) | Versatile;
-    >>  >>  |   2h Melee | 5(3) | Versatile;
+    >>  >>  |   2h Melee | 5(3) | <<  <<  << 
 Katana      | ♣♠1h Melee | 3(4) | Versatile; Bleed
-    >>  >>  |   2h Melee | 4(4) | Versatile; Bleed
+    >>  >>  |   2h Melee | 4(4) | <<  <<  << 
 Curved Blade| .♠1h Melee | ♠(3) | Bleed    ;
 Rapier      | .♠1h Melee | ♦(4) | Pierce   ; Defense+
 ```
@@ -22,8 +22,9 @@ Rapier      | .♠1h Melee | ♦(4) | Pierce   ; Defense+
 ```
 Hatchet     | ♣♠1h Mixed | 3(2) | Throw    
 Felling Axe | ♣.1h Melee | 3(♣) | Versatile; Siege
->>  >>  >>  |   2h Melee | 4(♣) | Versatile; Siege
-Battle Axe  | ♣.2h Melee | 4(♣) | Bleed    ; Pierce
+    >>  >>  |   2h Melee | 4(♣) | <<  <<  << 
+Battle Axe  | ♣.1h Melee | 5(1) | Versatile; Bleed
+    >>  >>  | ♣.2h Melee | 5(♣) | <<  <<  <<
 ```
 
 ### Blunt
@@ -42,7 +43,7 @@ Sledge      | ♣.2h Melee | 6(2) | Unwldy   ; Siege
 ```
 Staff       | ♣♠2h Reach | 2(3)	| Athlete  ; Control
 Spear       | ♣♠1h Reach | 3(3) | Versatile; Throw+
->>  >>  >>  | ♣♠2h Reach | 4(3) | Versatile; Throw+
+>>  >>  >>  | ♣♠2h Reach | 4(3) | <<  <<  <<
 Halberd     | ♣.2h Reach | 4(♠) | Pierce   ; Control
 Glaive      | .♠2h Reach | 4(♣) | Sweep    ; Bleed
 ```
@@ -83,6 +84,7 @@ Cannon      | ♣.2h Extrm | 2d(3)| Massive; Siege/Reload++
 
 ```
 Blood Knife | .♠1h Close | 3(♠) | Bleed
+Miséricorde | .♠1h Close | 3(4) | vsDown: Keen
 Needle      | .♠1h Close | 1(♦) | Keen  	; Throw
 Parry Dagger| .♠1h Close | 3(♠) | Pierce	; Defense+
 StudGauntlet| ♣.1h Close | 2(3) | Unarmed	; Shield(2)
