@@ -13,13 +13,14 @@
 
 ### [Magic](Magic)
   
-- [☁️ Air](Magic-Air)
+- [🌪 Air](Magic-Air)
 - [⛰️ Earth](Magic-Earth)
 - [🔥 Fire](Magic-Fire)
+- [❄ Ice](Magic.Ice)
 - [⚡ Lightning](Magic-Lightning)
 - [🕯️ Void](Magic-Void)
 - [🪑 Anima](Magic-Anima)
-- [🌤️ Benediction](Magic-Benediction)
+- [☀ Benediction](Magic-Benediction)
 - [🌙 Illusion](Magic-Illusion#Basic-Spells)
 - [🧿 Scry](Magic-Scry)
 
@@ -28,7 +29,7 @@
 [`☁AIR`](Magic-Air)
 [`◭ERT`](Magic-Earth)
 [`🜂FIR`](Magic-Fire)
-[`❆ICE`](Magic-Ice)
+[`❆ICE`](Magic.Ice)
 [`🗲LIT`](Magic-Lightning)
 [`☂WAT`](Magic-Water)
 <br/>
