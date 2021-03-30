@@ -46,13 +46,6 @@
 
 ---
 
-> **Stagger :**<br>Target loses a ◇Minor Action from their next turn. Targets with no ◇Minors to lose are Stunned.  
-> **Pierce :** <br>Each point of 🛡Armor blocks 1 less damage  
-> **Slow :**   <br>Each round, target gains one less ◇Minor and ↻Reaction  
-> **Frozen :** <br>Target is completely unable to act, and can't recover 💟Health. Target is protected from outside damage, though 4+ Blunt, Crush, or Fire damage can break a target free.
-
----
-
 ```markdown
 **Chill** (Basic) `[T0❄️|🏹Short]`  
 `[◆A]` Quickly chill something down to freezing temperatures. Freeze any exposed water (creating at most a block of ice or snow ♟️=❄️)  
