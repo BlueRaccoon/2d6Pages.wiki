@@ -33,7 +33,7 @@ Manipulate and control electricity. Magnetize metal objects, shock others on con
 Manipulate and control water. Levitate large pools of liquid, crash into enemies with massive tides, clean purify or drown, and become a near unstoppable force (with a grand enough water source). </em>
 
 ### The World
-- [<b>☄️Ballistic</b>](Magic-Ballistic) <br> <em>
+- [<b>☄️Artillery</b>](Magic.Artillery) <br> <em>
 Hold raw, explosive magical power in the palm of your hand. Fill the air with fireworks, fire devastating beams of energy, and toss out glowing mines waiting to be set off. </em>
 - [<b> 🌀 Distortion </b>](Magic-Distort) <br> <em>
 Warp the fabric of space and time. Open portals that take you to other places, re-orient the world, and warp size or distance.
