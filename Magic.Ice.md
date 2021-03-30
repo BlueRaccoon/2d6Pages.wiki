@@ -36,6 +36,7 @@
 ---
 ### Effect Reference
 
+- **`Damage`** Damaged Items and Obstacles are less effective (DISADV to use, Shield-1, Armor-1, no Damage Resistance, etc). Items or Obstacles that are damaged twice become Broken, and are unusable. *(Powerful or Magical items may need to be 'Damaged' a number of times equal to their Tier)*
 - **`Fragile`** Fragile Weapons are **Damaged** on Crit. Fragile Armor, Shields, and Obstacles are **Damaged** by Crits.
 - **`Frozen`** Target is completely unable to act, and can't recover 💟Health. Target is protected from outside damage, though 4+ Blunt, Crush, or Fire damage can break a target free.
 - **`Keen`** Attacks Crit on 5/6
