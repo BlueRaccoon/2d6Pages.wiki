@@ -25,7 +25,7 @@ Control the wind. Push and pull allies and enemies, create blistering whirlwinds
 Shift and control the earth beneath your feet. Control the terrain with walls and trenches, burst stone monoliths from the ground to intercept attacks and launch enemies, and eventually learn to swim through dirt and stone like water. </em>
 - [<b>🔥 Fire</b>](Magic-Fire) <br> <em>
 Manipulate fire. Create blasts and waves of fire, igniting enemies and slowly setting the area ablaze. Try to control an ever growing wildfire, steering it away from yourself and your allies. Consume your enemies in a massive blaze, while trying not to consume yourself. </em>
-- [<b>❄️ Ice</b>](Magic-Ice) (incomplete) <br> <em>
+- [<b>❄️ Ice</b>](Magic.Ice) <br> <em>
 Freeze the air around you. Create structures of frost and ice, fire blasts of freezing wind to slow and exhaust others, and flash-freeze whatever you touch. </em>
 - [<b> ⚡ Lightning </b>](Magic-Lightning) <br> <em>
 Manipulate and control electricity. Magnetize metal objects, shock others on contact, and throw bolts of devastating lightning </em>
