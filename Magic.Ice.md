@@ -7,7 +7,7 @@
 
 **Creating Ice** relies on water in the environment. In areas with little or no humidity (such as deserts, droughts, or large fires), casters may need to provide their own water.  
 
-# Ice Magic
+# ❄ Ice Magic
 
 ### Chill
 - **Chill** (Basic) `[T0❄️|🏹Short]`  
@@ -34,7 +34,17 @@
   - `[◆◇A+]`*(Incomplete; Create massive area of Difficult Terrain, poor visibility, and repeated Blunt/Frost damage, possibly with recurring Initiative effects)*
 
 ---
-### Common Ice Effects
+### Effect Reference
+
+- **`Fragile`** Fragile Weapons are **Damaged** on Crit. Fragile Armor, Shields, and Obstacles are **Damaged** by Crits.
+- **`Frozen`** Target is completely unable to act, and can't recover 💟Health. Target is protected from outside damage, though 4+ Blunt, Crush, or Fire damage can break a target free.
+- **`Keen`** Attacks Crit on 5/6
+- **`Knock Down`** Target is knocked to the ground. Melee attacks against them have ADV, and they are unable to Move until they ◇Stand Up.
+- **`Slow`** Each round, target gains one less ◇Minor and ↻Reaction
+- **`Stagger`** Target loses a ◇Minor Action from their next turn. **Stunned** if no ◇Minors remain.
+- **`Stun`** Target is unable to act, and Melee/Brawl Attacks against them have ADV. Remains until target uses an ◆Action to recover.
+
+---
 
 > **Stagger :**<br>Target loses a ◇Minor Action from their next turn. Targets with no ◇Minors to lose are Stunned.  
 > **Pierce :** <br>Each point of 🛡Armor blocks 1 less damage  
@@ -42,6 +52,7 @@
 > **Frozen :** <br>Target is completely unable to act, and can't recover 💟Health. Target is protected from outside damage, though 4+ Blunt, Crush, or Fire damage can break a target free.
 
 ---
+
 ```markdown
 **Chill** (Basic) `[T0❄️|🏹Short]`  
 `[◆A]` Quickly chill something down to freezing temperatures. Freeze any exposed water (creating at most a block of ice or snow ♟️=❄️)  
