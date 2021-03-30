@@ -19,6 +19,7 @@
 - [❄ Ice](Magic.Ice)
 - [⚡ Lightning](Magic-Lightning)
 - [☄ Artillery](Magic.Artillery)
+- [⛓ Solidics](Magic.Solidics)
 - [🕯️ Void](Magic-Void)
 - [🪑 Anima](Magic-Anima)
 - [☀ Benediction](Magic-Benediction)
@@ -37,7 +38,7 @@
 [`☄ART`](Magic.Artillery)
 [`⇆DIS`](Magic-Distortion)
 [`⚝ENC`](Magic-Enchant)
-[`⛓SOL`](Magic-Solidics)
+[`⛓SOL`](Magic.Solidics)
 [`⚖TRN`](Magic-Transmutation)
 [`ΩVOI`](Magic-Void)
 <br/>
