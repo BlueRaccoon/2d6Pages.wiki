@@ -18,6 +18,7 @@
 - [🔥 Fire](Magic-Fire)
 - [❄ Ice](Magic.Ice)
 - [⚡ Lightning](Magic-Lightning)
+- [☄ Artillery](Magic.Artillery)
 - [🕯️ Void](Magic-Void)
 - [🪑 Anima](Magic-Anima)
 - [☀ Benediction](Magic-Benediction)
@@ -33,7 +34,7 @@
 [`🗲LIT`](Magic-Lightning)
 [`☂WAT`](Magic-Water)
 <br/>
-[`☄BAL`](Magic-Ballistic)
+[`☄ART`](Magic.Artillery)
 [`⇆DIS`](Magic-Distortion)
 [`⚝ENC`](Magic-Enchant)
 [`⛓SOL`](Magic-Solidics)
