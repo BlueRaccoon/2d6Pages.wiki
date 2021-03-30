@@ -39,7 +39,7 @@ Hold raw, explosive magical power in the palm of your hand. Fill the air with fi
 Warp the fabric of space and time. Open portals that take you to other places, re-orient the world, and warp size or distance.
 - [<b> ✨ Enchant </b>](Magic-Enchant) <br> <em>
 Manipulate and control magic itself. Detect and alter magic in the world, shape and alter your own spells, steal or disenchant spells, and devastate beings that live through magic. </em>
-- [<b> ⛓️ Solidics </b>](Magic-Solidics) <br> <em>
+- [<b> ⛓️ Solidics </b>](Magic.Solidics) <br> <em>
 Create and control solid shapes made of magic. Protect yourself and allies with walls and barriers, create tools and weapons controlled with your mind, and encase yourself or others in a solid shell of magic. </em>
 - [<b> ⚖️ Transmutation </b>](Magic-Transmute) (incomplete) <br> <em>
 Reform and shape the world around you to suit your needs. Break objects down into raw materials, reforge them in moments, create impossible tools and structures, or delve into the deadly and dangerous craft of transmuting the living. </em>
