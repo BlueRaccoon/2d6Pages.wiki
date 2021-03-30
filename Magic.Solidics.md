@@ -15,7 +15,7 @@ Solidics often appears as a rigid glowing material, like hard light. The caster 
   - `[◇M]` Summon a small, solid, floating magical shape (hand, cup, tool, or other small figure). It can move and interact (gaining `◇M◆A` each round). It has `♣♠0`, can lift 5lb, uses your Skills, and is dispersed by damage.
 
 ### Barrier
-- **Barrier** `[T0⛓|🏹Med|🧠Focus]`  
+- **Barrier** `[T1⛓|🏹Med|🧠Focus]`  
   - `[◆A]` Coat yourself (or an ally) in magical armor; gain 🛡️Armor up to `Tier+1`  
   - `[◆A]` Enclose an Area with a magic bubble. It can be solid or opaque, and can absorb up to `⛓+Tier` Damage before breaking (it resists 3 Damage from each hit, except from Siege/Disenchant). Large creatures can break through it with **♣Athletic vs Tier**
 
@@ -39,7 +39,7 @@ Solidics often appears as a rigid glowing material, like hard light. The caster 
 **Tiny Tool** `[T0⛓|🧠Focus]`  
 `[◇M]` Summon a magic hand, cup, tool, or other small floating figure. It can Move/Interact each round. It has `♣♠0`, can lift 5lb, and uses ⛓ for most skills.
 
-**Barrier** `[T0⛓|🏹Med|🧠Focus]`  
+**Barrier** `[T1⛓|🏹Med|🧠Focus]`  
 `[◆A]` Coat self or ally in magical armor; `🛡️=T+1`  
 `[◆A]` Enclose an Area with a magic bubble. Can be transparent or opaque. **♣Fight vs Tier** to break through, otherwise it stops `⛓+Tier` damage (Resist 3 dmg per hit, except from Siege/Disenchant)
 
