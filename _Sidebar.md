@@ -57,4 +57,4 @@
 - [**Grifter**](Discipline-Grifter)
 - [**Magpie**](Discipline-Magpie)
 - [**Scrapper**](Discipline-Scrapper)
-- [...More](Temp:Discipline)
+- [More](Temp:Discipline)
