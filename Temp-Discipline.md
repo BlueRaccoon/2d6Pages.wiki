@@ -103,7 +103,7 @@
 
 `[◇M]` **Coordinate Move**: A number of allies equal to your Presence may Move or Escape.  
 
-`[◆A]` **Rally Strike**: Make an Attack. Restore 💟Health equal to your ♥Heart to a number of allies equal to your Presence/Theatrics  
+`[◆A]` **Rally Strike**: Make an Attack. On hit, Restore 💟Health equal to your ♥Heart to a number of allies equal to your Presence/Theatrics  
 
 `[◆A]` **Issue Command**: Issue a command to a number of allies equal to your Presence. They gain Advantage and Fortune on their next roll related to that task.  
 
