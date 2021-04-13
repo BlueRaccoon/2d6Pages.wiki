@@ -36,7 +36,7 @@ If a character has *Extrasense* or otherwise heavily relies on a sense not simul
 
 **[Disguise](Magic-Illusion#[T2]-Disguise)** — T2 🜛Illusion (Basic Spell)
 
-- [◆f] Enchant yourself, a touched creature, or an object you can see with a compelling disguise of `Tier+1` Senses. You can change the disguise using an ◆Action, though you can't change the Senses used.
+- [◆f] Enchant yourself, a touched creature, or an object you can see with a compelling disguise of `Tier-1` Senses. You can change the disguise using an ◆Action, though you can't change the Senses used.
 - You can disguise can at most cover a Large (♟4) target, and can't dramatically alter the size or shape of the target.
 - Living targets can roll `♥ Will/Presence vs Tier`  to refuse the disguise, and can roll again to dispel it with an ◆Action.
 - **Enhanced :** Disguise 2 additional targets
